@@ -1,0 +1,32 @@
+{
+  "title": "Literature-scale benchmarking of genetic loss-of-function proliferation claims against genome-wide CRISPR screens in oral and head and neck squamous cell carcinoma (Analysis Code and Curated Data)",
+  "description": "Reproducible Python and R benchmarking pipeline (scripts 00-20 and run_all.sh), frozen 23 November 2026 bibliographic and entity snapshots, structured perturbation-phenotype records, and blinded dual-investigator precision and recall curation datasets.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Dou, Wendi",
+      "affiliation": "I.M. Sechenov First Moscow State Medical University (Sechenov University)",
+      "orcid": "0009-0008-2815-3726"
+    },
+    {
+      "name": "Yu, Xiang",
+      "affiliation": "I.M. Sechenov First Moscow State Medical University (Sechenov University)",
+      "orcid": "0009-0008-1383-1862"
+    },
+    {
+      "name": "Zhang, Shangmin",
+      "affiliation": "I.M. Sechenov First Moscow State Medical University (Sechenov University)",
+      "orcid": "0009-0003-1846-9333"
+    }
+  ],
+  "keywords": [
+    "oral squamous cell carcinoma",
+    "head and neck squamous cell carcinoma",
+    "CRISPR-Cas9 functional genomics",
+    "RNA interference",
+    "target validation",
+    "meta-research",
+    "Cancer Dependency Map"
+  ]
+}
