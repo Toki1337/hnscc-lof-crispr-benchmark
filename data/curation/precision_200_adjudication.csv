@@ -1,0 +1,23 @@
+claim_uid,pmid,symbol,Investigator_1_verdict,Investigator_2_verdict,adjudicated_verdict,adjudication_notes
+CLM-017,21496182,MCL1,yes,no,yes,YD-15 salivary MEC included in non-oral HNSCC; MCL1 siRNA reduced MTS growth
+CLM-020,22198615,BSG,yes,no,yes,"SACC-83 salivary AdCC included, BSG RNAi reduced proliferation and xenograft growth"
+CLM-028,23736260,CTNNB1,yes,no,yes,"Primary salivary SCC tumor-propagating cells, untreated CTNNB1 siRNA reduced proliferation"
+CLM-031,24625449,DNMT3B,no,yes,no,"No genetic LOF specified (""inhibition of DNMT3b"" only)"
+CLM-062,28107185,HAS3,no,yes,no,"Rescue in HAS3-overexpressing cells only, no endogenous knockdown assay"
+CLM-065,28337279,AGR2,yes,no,yes,"SACC-83/SACC-LM salivary AdCC included, AGR2 knockdown reduced proliferation"
+CLM-074,30728908,CD274,yes,no,no,"Irradiated radioresistant sublines, unirradiated baseline not reported"
+CLM-084,31966869,EGFR,no,yes,no,"JK184 + shEGFR combo vs single agent only, unconditioned shEGFR effect not shown"
+CLM-086,32220804,P4HA3,no,yes,yes,P4HA3 knockdown in CAL27 and FaDu reduced CCK-8 growth and colonies
+CLM-092,32979859,MB21D2,no,yes,no,siRNA tested in ectopically MB21D2-overexpressing cells only
+CLM-102,33954053,MMP1,no,yes,no,"Generic ""inhibition of SPP1, SERPINE1 and MMP1"", siRNA/shRNA/CRISPR not stated"
+CLM-129,36352396,AEBP1,yes,no,yes,In vivo xenograft growth decreased with AEBP1 silencing alone (sulfasalazine in vitro only)
+CLM-140,37831273,CCR5,yes,no,no,Only tested under exogenous rhCCL5 stimulation
+CLM-152,38831514,CSF2,no,yes,no,"Proliferation reported for CSF2 overexpression only, knockdown reported invasion"
+CLM-155,39060071,KMT2D,yes,no,no,"Mouse GEMM (CCL2/TAM-mediated), human HNSCC in vitro growth not reported"
+CLM-159,39677690,MARCHF8,yes,no,no,Host CD8+ T-cell dependent syngeneic effect
+CLM-165,40083932,IL4I1,yes,no,yes,"NPC included under non-oral HNSCC, IL4I1 silencing reduced proliferation and colonies"
+CLM-171,40346036,SYT7,yes,no,yes,NPC included under non-oral HNSCC
+CLM-177,40719074,SLC31A1,no,yes,yes,"SLC31A1 siRNA reduced OSCC growth in vitro/in vivo, separate from chelator + anti-PD-1"
+CLM-184,41423010,NAA40,yes,no,no,"CD8+ T-cell cytotoxicity co-culture, in vivo reduction required T-cell reconstitution"
+CLM-187,41715179,FOXM1,yes,no,no,M2 macrophage conditioned medium + MSO co-treatment
+CLM-195,42482385,KRTAP2-3,no,yes,yes,Endogenous KRTAP2-3 downregulation across OSCC lines reduced proliferation and tumor growth

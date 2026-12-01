@@ -1,0 +1,6 @@
+pmid,symbol,Investigator_1_called,Investigator_2_called,adjudicated_decision,adjudication_rationale
+11953864,PTGS2,yes,no,include,PTGS2 antisense oligo in NA tongue SCC cells induced G0/G1 arrest without NS-398
+32220804,P4HA3,no,yes,include,P4HA3 knockdown in CAL27 and FaDu reduced CCK-8 growth and colony formation
+32566006,SATB2,yes,no,include,"SATB2 siRNA in hypoxic SCC9 reduced CCK-8 growth, colonies, and cell-cycle progression"
+40748969,CDK1,no,yes,exclude,"Tested for AS/BJO-NE response, unconditioned CDK1 knockdown growth reduction not stated"
+41802050,MARCHF8,yes,no,exclude,Syngeneic Marchf8-KO HPV+ HNC effect mediated by MHC-I and NK/CD8+ T cells

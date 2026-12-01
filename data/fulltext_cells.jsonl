@@ -1,0 +1,2273 @@
+{"pmid": "42525787", "cells": []}
+{"pmid": "42227584", "cells": ["OVCAR5", "OE21", "CAL33", "293T", "KYSE70"]}
+{"pmid": "41886374", "cells": ["CAL27", "HN13", "HN4A4", "NOKSI"]}
+{"pmid": "41802050", "cells": ["NTERT1", "SCC152", "MEERL"]}
+{"pmid": "41806645", "cells": ["SCC4"]}
+{"pmid": "41831033", "cells": ["CAL27"]}
+{"pmid": "41850175", "cells": ["CAL27", "SCC9"]}
+{"pmid": "41689795", "cells": []}
+{"pmid": "41699002", "cells": ["THP1", "RAW2647", "M0"]}
+{"pmid": "41708803", "cells": ["TU177", "FADU"]}
+{"pmid": "41715179", "cells": ["HSC3"]}
+{"pmid": "41731057", "cells": []}
+{"pmid": "41792107", "cells": ["FADU", "SCC15"]}
+{"pmid": "41673235", "cells": []}
+{"pmid": "41673322", "cells": ["SCC15", "MOC2", "C57BL6"]}
+{"pmid": "41677642", "cells": ["UCSFOT1109", "CAL27"]}
+{"pmid": "41678015", "cells": ["CAL27"]}
+{"pmid": "41473330", "cells": ["MOC1", "HN13", "HNSCC151"]}
+{"pmid": "41493594", "cells": ["HSC4"]}
+{"pmid": "41506484", "cells": ["SCC9", "B16F10", "C57BL6", "SCC9CISR", "CISR"]}
+{"pmid": "41507992", "cells": ["SCC152", "HEK293T"]}
+{"pmid": "41521225", "cells": ["UMSCC047", "93VU147T"]}
+{"pmid": "41524724", "cells": ["FADU", "ONO2"]}
+{"pmid": "41548474", "cells": ["DTP", "SCC9P", "HSC3P"]}
+{"pmid": "41549062", "cells": ["HNCAF37", "SCC35"]}
+{"pmid": "41558114", "cells": ["CAL27"]}
+{"pmid": "41560312", "cells": ["AMCHN8", "TU212"]}
+{"pmid": "41580785", "cells": ["CAL27", "SCC9"]}
+{"pmid": "41382246", "cells": []}
+{"pmid": "41388392", "cells": ["CAL27"]}
+{"pmid": "41390529", "cells": ["NK92", "LV"]}
+{"pmid": "41399371", "cells": ["TW15"]}
+{"pmid": "41410182", "cells": []}
+{"pmid": "41416398", "cells": ["CAL27", "CAL33"]}
+{"pmid": "41419462", "cells": ["CAL27", "HN6", "SH1", "HN6SH1", "SCC1"]}
+{"pmid": "41423460", "cells": ["SCC25", "E1351"]}
+{"pmid": "41427272", "cells": []}
+{"pmid": "41429863", "cells": ["SCC4", "CAL27", "HEK293T"]}
+{"pmid": "41436732", "cells": ["HSC6", "SCC9"]}
+{"pmid": "41438577", "cells": []}
+{"pmid": "41447430", "cells": ["CAL27", "SCC25"]}
+{"pmid": "41469752", "cells": ["TU212", "TU686"]}
+{"pmid": "41263490", "cells": ["OSC19"]}
+{"pmid": "41271789", "cells": []}
+{"pmid": "41298817", "cells": ["CAL27"]}
+{"pmid": "41307610", "cells": ["HNE1", "610B", "HNE1AND"]}
+{"pmid": "41318566", "cells": ["CAL33"]}
+{"pmid": "41327788", "cells": ["CCK8", "D562"]}
+{"pmid": "41328275", "cells": []}
+{"pmid": "41350246", "cells": ["HSC3", "HOK", "CCK8"]}
+{"pmid": "41350832", "cells": ["SCC9", "CAL27"]}
+{"pmid": "41366019", "cells": ["CAL27"]}
+{"pmid": "41256649", "cells": []}
+{"pmid": "41261346", "cells": ["FADU"]}
+{"pmid": "41099090", "cells": []}
+{"pmid": "41107546", "cells": []}
+{"pmid": "40951290", "cells": ["B16F10"]}
+{"pmid": "40953822", "cells": []}
+{"pmid": "40954243", "cells": []}
+{"pmid": "40985049", "cells": ["DETROIT562", "UMSCC49", "UMSCC97"]}
+{"pmid": "40993737", "cells": ["MOC1"]}
+{"pmid": "41002590", "cells": ["SNU1041"]}
+{"pmid": "41003867", "cells": []}
+{"pmid": "40736231", "cells": ["293T", "UM1", "4MOSC2", "B16"]}
+{"pmid": "40748969", "cells": ["CAL27", "ASBJO"]}
+{"pmid": "40768535", "cells": ["UMSCC11B", "UMSCC11BCAS9", "UMSCC11BCLASP1"]}
+{"pmid": "40815147", "cells": ["PBR322", "PSV2", "NEO", "293TT"]}
+{"pmid": "40858538", "cells": ["SCC9", "CAL27"]}
+{"pmid": "40877432", "cells": []}
+{"pmid": "40900300", "cells": ["SCC25", "CAL27"]}
+{"pmid": "40902039", "cells": ["MOC1", "MOC2"]}
+{"pmid": "40623983", "cells": ["CNE2", "CNE1"]}
+{"pmid": "40624715", "cells": ["C6661", "58F", "HONE1"]}
+{"pmid": "40628426", "cells": ["NOK"]}
+{"pmid": "40629333", "cells": ["CAL27"]}
+{"pmid": "40659782", "cells": []}
+{"pmid": "40659945", "cells": []}
+{"pmid": "40660234", "cells": ["FADU", "SCC15"]}
+{"pmid": "40703474", "cells": ["HSC3"]}
+{"pmid": "40703658", "cells": ["SCC9", "SCC4"]}
+{"pmid": "40708830", "cells": ["SCC9", "SCC15", "CCK8"]}
+{"pmid": "40530118", "cells": ["MGC803", "HGC27"]}
+{"pmid": "40533448", "cells": []}
+{"pmid": "40533463", "cells": ["SUNE1"]}
+{"pmid": "40533862", "cells": ["TC1", "C57BL6"]}
+{"pmid": "40537792", "cells": []}
+{"pmid": "40538996", "cells": ["FADU", "DETROIT562"]}
+{"pmid": "40564887", "cells": []}
+{"pmid": "40586636", "cells": ["CAL27", "TSCC"]}
+{"pmid": "40593620", "cells": []}
+{"pmid": "40594481", "cells": ["SCC25", "FADU", "HEK293T"]}
+{"pmid": "40596490", "cells": ["MV411", "HCT116", "KASUMI3"]}
+{"pmid": "40604770", "cells": ["CNE2", "CNE2RR"]}
+{"pmid": "40608530", "cells": ["SCC9", "SCC9CISR"]}
+{"pmid": "40613957", "cells": []}
+{"pmid": "40614468", "cells": ["SCC25", "CAL27"]}
+{"pmid": "40615486", "cells": []}
+{"pmid": "40621114", "cells": ["FADU"]}
+{"pmid": "40438695", "cells": []}
+{"pmid": "40442479", "cells": ["CAL27", "SCC9"]}
+{"pmid": "40444012", "cells": ["HN13", "HSC4"]}
+{"pmid": "40445239", "cells": []}
+{"pmid": "40450055", "cells": ["SCC7", "CAL27"]}
+{"pmid": "40460357", "cells": []}
+{"pmid": "40461920", "cells": ["FADU", "SCC15", "LV"]}
+{"pmid": "40464944", "cells": []}
+{"pmid": "40475017", "cells": ["CAL27"]}
+{"pmid": "40475776", "cells": ["C57BL6J"]}
+{"pmid": "40490643", "cells": ["SCC25", "SCC25CM"]}
+{"pmid": "40498062", "cells": ["CAL27", "SCC9", "BALBC", "FADU", "HEK293T", "SHISOFORM"]}
+{"pmid": "40500109", "cells": ["THP1", "BMDM"]}
+{"pmid": "40500270", "cells": []}
+{"pmid": "40325149", "cells": []}
+{"pmid": "40346036", "cells": ["C6661", "HONE1", "SHCTRL", "SHSYT7"]}
+{"pmid": "40349285", "cells": ["SCC9", "CAL27"]}
+{"pmid": "40369665", "cells": ["SCC25", "CAL27", "KD2", "PCDNA31"]}
+{"pmid": "40371988", "cells": ["SCC61", "FADU", "PLKO1"]}
+{"pmid": "40372539", "cells": ["CAL27"]}
+{"pmid": "40383838", "cells": ["FADU"]}
+{"pmid": "40392501", "cells": ["SNU1076", "SNU1041"]}
+{"pmid": "40400005", "cells": []}
+{"pmid": "40407216", "cells": ["TU686", "HN12", "JHU029"]}
+{"pmid": "40410851", "cells": ["CAL27"]}
+{"pmid": "40411544", "cells": ["SCCVII", "AMCHN8", "CAL27"]}
+{"pmid": "40422535", "cells": ["58F", "CAL27"]}
+{"pmid": "40178046", "cells": ["CAL27", "HSC6"]}
+{"pmid": "40185978", "cells": ["SCC9"]}
+{"pmid": "40195315", "cells": ["CAL27", "SCC25"]}
+{"pmid": "40196418", "cells": ["HFF", "C57BL6"]}
+{"pmid": "40206095", "cells": []}
+{"pmid": "40239645", "cells": ["HN6"]}
+{"pmid": "40246812", "cells": ["CAL27"]}
+{"pmid": "40259045", "cells": ["FADU", "HEK293T", "SASLN"]}
+{"pmid": "40259370", "cells": ["FADU"]}
+{"pmid": "40264050", "cells": ["SCC9"]}
+{"pmid": "40270464", "cells": ["FADU", "LIULSC1", "TU177", "HEK293T"]}
+{"pmid": "40272637", "cells": ["CAL27", "YES2"]}
+{"pmid": "40275154", "cells": ["SCC7", "THP1M0"]}
+{"pmid": "40276611", "cells": []}
+{"pmid": "40290124", "cells": []}
+{"pmid": "40088800", "cells": []}
+{"pmid": "40114316", "cells": ["FADU"]}
+{"pmid": "40119074", "cells": ["SCC9"]}
+{"pmid": "40129951", "cells": []}
+{"pmid": "40130381", "cells": ["AMCHN8", "TU212", "CCK8"]}
+{"pmid": "40133986", "cells": ["MCF7", "MCF10A"]}
+{"pmid": "40135589", "cells": ["HSC3", "CAL27"]}
+{"pmid": "40137387", "cells": []}
+{"pmid": "40140757", "cells": ["TU177", "FADU"]}
+{"pmid": "40152495", "cells": []}
+{"pmid": "40155518", "cells": ["SCC9"]}
+{"pmid": "40156159", "cells": ["KYSE30", "KYSE150"]}
+{"pmid": "40169985", "cells": []}
+{"pmid": "40176088", "cells": ["CAL27", "FADU"]}
+{"pmid": "40016474", "cells": ["CAL27", "UMSCC1", "CAFS5S6"]}
+{"pmid": "40017056", "cells": ["SCC11B", "HACAT"]}
+{"pmid": "40017157", "cells": ["CAL27"]}
+{"pmid": "40018039", "cells": ["HSC3", "SCC9"]}
+{"pmid": "40038044", "cells": ["CAL27"]}
+{"pmid": "40045286", "cells": ["AMCHN8", "FADU"]}
+{"pmid": "40045362", "cells": ["CAL27", "SCC9", "PGCSIH1", "BALBC", "H11"]}
+{"pmid": "40064955", "cells": []}
+{"pmid": "40065044", "cells": []}
+{"pmid": "40065703", "cells": ["AMCHN8", "CAL27"]}
+{"pmid": "40069143", "cells": ["LN11", "S1F", "R2F"]}
+{"pmid": "40084046", "cells": []}
+{"pmid": "40087375", "cells": ["CAL27"]}
+{"pmid": "40087716", "cells": ["HNE2", "CNE2", "CCK8"]}
+{"pmid": "39901205", "cells": []}
+{"pmid": "39911149", "cells": ["HSC3", "HN6"]}
+{"pmid": "39916998", "cells": []}
+{"pmid": "39928282", "cells": ["CAL27", "FADU", "TU686"]}
+{"pmid": "39939664", "cells": ["HUH7", "HCCLM3"]}
+{"pmid": "39945227", "cells": ["OECM1"]}
+{"pmid": "39953670", "cells": []}
+{"pmid": "39967877", "cells": ["MEER", "AMCHN8"]}
+{"pmid": "39970625", "cells": []}
+{"pmid": "39980548", "cells": []}
+{"pmid": "40016264", "cells": ["CCK8"]}
+{"pmid": "39820554", "cells": ["UTSCC24B", "UTSCC42B"]}
+{"pmid": "39833105", "cells": ["CAL27", "SCC25", "CAL27NC", "SH"]}
+{"pmid": "39834862", "cells": ["FADU", "293T"]}
+{"pmid": "39839490", "cells": []}
+{"pmid": "39846637", "cells": ["E1"]}
+{"pmid": "39851519", "cells": []}
+{"pmid": "39854737", "cells": ["SCC4", "UMSCC47"]}
+{"pmid": "39865289", "cells": ["HEP2", "CAL27"]}
+{"pmid": "39868226", "cells": []}
+{"pmid": "39869954", "cells": ["TU177", "16HBE", "TU212", "TU686", "LSCC"]}
+{"pmid": "39871949", "cells": []}
+{"pmid": "39879476", "cells": ["SCC4", "HSC3"]}
+{"pmid": "39886949", "cells": []}
+{"pmid": "39886980", "cells": ["DOK", "TW26", "293T"]}
+{"pmid": "39890801", "cells": ["FADU"]}
+{"pmid": "39892781", "cells": ["FADU", "CAL27"]}
+{"pmid": "39719436", "cells": ["FADURR", "22RV1RR"]}
+{"pmid": "39722007", "cells": ["SCC9", "CAL27", "PLKO1", "293T"]}
+{"pmid": "39736115", "cells": ["UMSCC104", "FADU", "UMSCC"]}
+{"pmid": "39737129", "cells": ["TAC8113", "SCC4", "TCA8113"]}
+{"pmid": "39739317", "cells": ["SACC83"]}
+{"pmid": "39744569", "cells": ["SCC9", "CAL27"]}
+{"pmid": "39749700", "cells": ["FDLSC1", "AMCHN8"]}
+{"pmid": "39762343", "cells": ["HN6", "PE", "CAPJ15", "HN13", "YD10B", "52", "53"]}
+{"pmid": "39773561", "cells": []}
+{"pmid": "39789065", "cells": ["FADU"]}
+{"pmid": "39791220", "cells": ["HSC3", "OECM1", "293T", "SAS"]}
+{"pmid": "39794830", "cells": []}
+{"pmid": "39815040", "cells": []}
+{"pmid": "39815211", "cells": ["HN4", "SCC9"]}
+{"pmid": "39604419", "cells": []}
+{"pmid": "39605072", "cells": ["SCC7", "CAL27", "293T"]}
+{"pmid": "39605563", "cells": []}
+{"pmid": "39608124", "cells": []}
+{"pmid": "39639713", "cells": ["FADU"]}
+{"pmid": "39673181", "cells": ["CAL27", "SCC9"]}
+{"pmid": "39697236", "cells": ["SCC131", "SCC084"]}
+{"pmid": "39702263", "cells": ["DETROIT562", "FADU"]}
+{"pmid": "39704209", "cells": ["OC2", "293T"]}
+{"pmid": "39716349", "cells": []}
+{"pmid": "39513374", "cells": ["UMSCC74A", "UMSCC74"]}
+{"pmid": "39523188", "cells": ["CAL27", "DOK"]}
+{"pmid": "39538332", "cells": ["HEP2"]}
+{"pmid": "39542656", "cells": ["C6661"]}
+{"pmid": "39543336", "cells": ["FADU", "SCC9"]}
+{"pmid": "39572025", "cells": ["HFKS"]}
+{"pmid": "39572544", "cells": ["HEK293T", "HEK293A", "CAL27", "MCF10A"]}
+{"pmid": "39576738", "cells": ["CA922", "KON"]}
+{"pmid": "39595043", "cells": ["CAL27", "TU686"]}
+{"pmid": "39595099", "cells": ["HSC3", "SCC25"]}
+{"pmid": "39344659", "cells": ["C918"]}
+{"pmid": "39360810", "cells": ["ORL174", "ORL215"]}
+{"pmid": "39392349", "cells": ["UMSCC1", "UMSCC47", "UMSCC1KAPPAB", "S2"]}
+{"pmid": "39395840", "cells": ["SCC7"]}
+{"pmid": "39400679", "cells": ["FADU", "MCF7"]}
+{"pmid": "39411143", "cells": []}
+{"pmid": "39431157", "cells": []}
+{"pmid": "39435241", "cells": []}
+{"pmid": "39472448", "cells": ["CAL27", "TU686"]}
+{"pmid": "39480592", "cells": ["FADU", "CAL27"]}
+{"pmid": "39489818", "cells": ["RAWGS", "C57BL6", "MOC2", "BALBC", "HEK293", "HEK293AD"]}
+{"pmid": "39244622", "cells": []}
+{"pmid": "39297393", "cells": []}
+{"pmid": "39319867", "cells": ["FADU"]}
+{"pmid": "39342601", "cells": []}
+{"pmid": "39068410", "cells": ["AMCHN8", "AMCHN3"]}
+{"pmid": "39071498", "cells": ["HSC3", "CAL27"]}
+{"pmid": "39091728", "cells": ["MOC2", "LY2", "C57BL6J", "BALBC", "RAWGS", "HEK293", "HEK293AD"]}
+{"pmid": "39104384", "cells": []}
+{"pmid": "39117659", "cells": ["SCC23", "SCC1"]}
+{"pmid": "39123466", "cells": []}
+{"pmid": "39124760", "cells": []}
+{"pmid": "39177014", "cells": ["SCC9", "SCC25"]}
+{"pmid": "39180200", "cells": []}
+{"pmid": "38966069", "cells": ["H103", "FADU", "SGMETTL3", "DETROIT562"]}
+{"pmid": "38979554", "cells": []}
+{"pmid": "38987730", "cells": ["CAL27", "SCC9"]}
+{"pmid": "38991376", "cells": ["SCC15", "SCC25", "CISR2", "CISR3"]}
+{"pmid": "38994041", "cells": ["OECM1", "HSC3"]}
+{"pmid": "39000035", "cells": []}
+{"pmid": "39007759", "cells": ["HAP1"]}
+{"pmid": "39015805", "cells": ["SCC15", "SCC9"]}
+{"pmid": "39030166", "cells": []}
+{"pmid": "39035008", "cells": ["MOC2", "MOC2TUMOR", "MOC2CIITA"]}
+{"pmid": "39035323", "cells": []}
+{"pmid": "39039706", "cells": ["TCA83", "SCC25"]}
+{"pmid": "39043683", "cells": ["CAL33"]}
+{"pmid": "38866739", "cells": []}
+{"pmid": "38866828", "cells": ["CAL27"]}
+{"pmid": "38887096", "cells": []}
+{"pmid": "38890650", "cells": ["HN"]}
+{"pmid": "38900797", "cells": ["KYSE510", "UASCC", "KYSE150", "FADU"]}
+{"pmid": "38911389", "cells": ["FADU", "SCC9"]}
+{"pmid": "38914506", "cells": ["CAL27"]}
+{"pmid": "38918702", "cells": ["HSC3"]}
+{"pmid": "38926796", "cells": ["SCC25", "FADU"]}
+{"pmid": "38927566", "cells": []}
+{"pmid": "38951593", "cells": ["SCC25", "SCC9", "BALBC"]}
+{"pmid": "38951654", "cells": ["A253"]}
+{"pmid": "38957610", "cells": []}
+{"pmid": "38961353", "cells": ["HN30", "SCC25"]}
+{"pmid": "38709899", "cells": ["A549"]}
+{"pmid": "38710200", "cells": ["HPCM2", "HSC3"]}
+{"pmid": "38734931", "cells": ["SCCVII", "293T"]}
+{"pmid": "38777998", "cells": ["CAL27"]}
+{"pmid": "38786003", "cells": []}
+{"pmid": "38795388", "cells": ["SCC15", "CAL27"]}
+{"pmid": "38817073", "cells": ["EIF3JDT", "CA922", "SCC25", "YD38"]}
+{"pmid": "38539232", "cells": []}
+{"pmid": "38539515", "cells": ["JHU011", "CAL27", "FADU"]}
+{"pmid": "38539573", "cells": ["HEK293"]}
+{"pmid": "38554152", "cells": ["HN6", "CAL33", "293T", "LV"]}
+{"pmid": "38577322", "cells": ["SCCVII", "SCCVIILUC"]}
+{"pmid": "38582791", "cells": []}
+{"pmid": "38594331", "cells": ["HN"]}
+{"pmid": "38609922", "cells": []}
+{"pmid": "38625978", "cells": ["SCC9", "SAS"]}
+{"pmid": "38637499", "cells": ["CAL27", "THP1"]}
+{"pmid": "38435153", "cells": []}
+{"pmid": "38438481", "cells": ["NT8E", "NIH3T3", "AW8507", "AW13516", "AW8507UBE3C", "293FT"]}
+{"pmid": "38443991", "cells": ["CAL27", "SCC25"]}
+{"pmid": "38447939", "cells": ["FADU", "CAL33", "FADUCLU", "DU145", "CLUOEFADU"]}
+{"pmid": "38474118", "cells": ["HSC3"]}
+{"pmid": "38478802", "cells": ["TU686"]}
+{"pmid": "38493249", "cells": []}
+{"pmid": "38500829", "cells": ["CAL27"]}
+{"pmid": "38505166", "cells": ["CAL27"]}
+{"pmid": "38517779", "cells": ["CELIGO", "58F", "FADU", "CNE2Z"]}
+{"pmid": "38523780", "cells": ["CAL27", "SCC4", "S2C", "3C", "PGMLV"]}
+{"pmid": "38528591", "cells": ["BALBC", "CAL27", "SCC25"]}
+{"pmid": "38529190", "cells": []}
+{"pmid": "38533057", "cells": ["CAL27", "HEK293T", "SHLRRC59", "SHCON"]}
+{"pmid": "38534932", "cells": ["UM1", "UMSCC5"]}
+{"pmid": "38321126", "cells": ["AMCHN8", "TU177"]}
+{"pmid": "38321460", "cells": ["SCC25", "SCC9"]}
+{"pmid": "38329386", "cells": ["UDSCC1"]}
+{"pmid": "38333638", "cells": ["HSC4", "CA922"]}
+{"pmid": "38346948", "cells": ["FADU", "JHU022", "CAL27", "JHU011", "CB17", "JHU", "HEK293T"]}
+{"pmid": "38349866", "cells": ["CNE2Z", "FADU"]}
+{"pmid": "38368415", "cells": ["HELA", "FADU", "UMSCC6"]}
+{"pmid": "38374934", "cells": []}
+{"pmid": "38378518", "cells": ["UMSCC10A", "UMSCC22B", "PURO"]}
+{"pmid": "38391917", "cells": []}
+{"pmid": "38398060", "cells": []}
+{"pmid": "38398123", "cells": ["CAL33", "SAS"]}
+{"pmid": "38399445", "cells": []}
+{"pmid": "38421310", "cells": ["ME180", "HT3", "HELA"]}
+{"pmid": "38421899", "cells": []}
+{"pmid": "38426543", "cells": ["FDLSC1", "TU177", "TU177LSCC"]}
+{"pmid": "38429254", "cells": ["CAL27", "FADU"]}
+{"pmid": "38429830", "cells": ["HEP2"]}
+{"pmid": "38430712", "cells": []}
+{"pmid": "38243370", "cells": ["CAL27", "SAS"]}
+{"pmid": "38244579", "cells": ["TU177"]}
+{"pmid": "38246976", "cells": []}
+{"pmid": "38250397", "cells": []}
+{"pmid": "38254031", "cells": ["OCSCC", "SCC25"]}
+{"pmid": "38254895", "cells": ["C57BL6"]}
+{"pmid": "38256104", "cells": ["CAL27", "SAS"]}
+{"pmid": "38258044", "cells": []}
+{"pmid": "38263290", "cells": ["HSC3M", "HSC3"]}
+{"pmid": "38268623", "cells": ["CAL27", "SCC9"]}
+{"pmid": "38271139", "cells": ["SCC4", "SCC25"]}
+{"pmid": "38273364", "cells": ["FADU", "CAL27", "FADUANDCAL27", "BALBC"]}
+{"pmid": "38274829", "cells": ["58F", "FADU"]}
+{"pmid": "38275880", "cells": ["HNO223"]}
+{"pmid": "38276004", "cells": []}
+{"pmid": "38303830", "cells": ["CAL27", "HSC3"]}
+{"pmid": "38303867", "cells": ["SAS", "YD38"]}
+{"pmid": "38303892", "cells": ["HSC2", "HSC3", "HT1080", "CA922"]}
+{"pmid": "38304522", "cells": []}
+{"pmid": "38068962", "cells": ["HSC3", "OECM1", "FADU"]}
+{"pmid": "38068984", "cells": []}
+{"pmid": "38069306", "cells": []}
+{"pmid": "38084868", "cells": ["SCC15", "HSC3", "HOK"]}
+{"pmid": "38102653", "cells": []}
+{"pmid": "38105907", "cells": ["CAL27", "SCC15"]}
+{"pmid": "38107049", "cells": []}
+{"pmid": "38132445", "cells": []}
+{"pmid": "38136338", "cells": ["CAL27", "SCC15"]}
+{"pmid": "38136426", "cells": ["SSC9", "CAL27", "PLKO1", "SCC9"]}
+{"pmid": "38137525", "cells": []}
+{"pmid": "38166970", "cells": ["HSC4", "HSC3"]}
+{"pmid": "38169376", "cells": ["CAL27"]}
+{"pmid": "38178094", "cells": ["SCC9", "SCC15"]}
+{"pmid": "38182548", "cells": ["HEYA8", "SKOV3", "293T"]}
+{"pmid": "38186303", "cells": ["CAL27"]}
+{"pmid": "38191346", "cells": []}
+{"pmid": "38213579", "cells": ["CAL27", "SCC25"]}
+{"pmid": "38226814", "cells": ["SCC152", "SHR", "MEERL"]}
+{"pmid": "38239393", "cells": []}
+{"pmid": "37948132", "cells": ["AMCHN8"]}
+{"pmid": "37949849", "cells": []}
+{"pmid": "37961092", "cells": ["SCC152", "SHR", "MEERL"]}
+{"pmid": "37965134", "cells": ["H322", "CAL27", "LV10N"]}
+{"pmid": "37967508", "cells": ["C6661", "NPC43", "C17", "NP69", "PDX03"]}
+{"pmid": "37968576", "cells": ["FADU"]}
+{"pmid": "37972575", "cells": ["BALBC"]}
+{"pmid": "37980168", "cells": ["CAL27"]}
+{"pmid": "38001610", "cells": []}
+{"pmid": "38004609", "cells": []}
+{"pmid": "38022093", "cells": []}
+{"pmid": "38025895", "cells": []}
+{"pmid": "38032139", "cells": ["SCC15", "HN6", "CAL33", "293T"]}
+{"pmid": "38033971", "cells": []}
+{"pmid": "38044583", "cells": []}
+{"pmid": "38057406", "cells": ["THP1", "SCC25", "CAL27"]}
+{"pmid": "38063205", "cells": ["FADU", "TU686"]}
+{"pmid": "38068849", "cells": []}
+{"pmid": "37833979", "cells": []}
+{"pmid": "37834346", "cells": ["UMSCC1", "FADU"]}
+{"pmid": "37840566", "cells": ["CAL27"]}
+{"pmid": "37842043", "cells": ["CAL27", "FADU"]}
+{"pmid": "37842569", "cells": ["SCC4"]}
+{"pmid": "37848855", "cells": ["FADU"]}
+{"pmid": "37854918", "cells": []}
+{"pmid": "37873389", "cells": ["UMSCC47"]}
+{"pmid": "37896139", "cells": ["COS7", "VX2"]}
+{"pmid": "37898690", "cells": ["293FT", "VSVG"]}
+{"pmid": "37901469", "cells": ["SNU1076"]}
+{"pmid": "37919747", "cells": ["TW26"]}
+{"pmid": "37927242", "cells": ["SCC9"]}
+{"pmid": "37940906", "cells": []}
+{"pmid": "37944249", "cells": ["DETROIT562", "FADU", "LVOE", "LVSH", "D562", "LV", "LVSHNC", "LVOENC"]}
+{"pmid": "37946196", "cells": []}
+{"pmid": "37946250", "cells": ["FADU"]}
+{"pmid": "40395309", "cells": []}
+{"pmid": "37686660", "cells": ["CAL27", "TU177", "TU686", "HEK293T"]}
+{"pmid": "37691034", "cells": ["SCC15"]}
+{"pmid": "37691922", "cells": ["FADU", "CAL27"]}
+{"pmid": "37705232", "cells": ["SCC9", "SCC15", "LV"]}
+{"pmid": "37723219", "cells": []}
+{"pmid": "37730275", "cells": ["MOC2"]}
+{"pmid": "37734878", "cells": []}
+{"pmid": "37743493", "cells": ["HSC3", "SAS", "CAL27"]}
+{"pmid": "37759448", "cells": ["SCC4", "HOK16B"]}
+{"pmid": "37759731", "cells": ["CAL27", "SCC9"]}
+{"pmid": "37760507", "cells": ["SCC9"]}
+{"pmid": "37779163", "cells": ["SCC4", "SCC25", "CAL27", "SCC4CR", "CAL27CR"]}
+{"pmid": "37786686", "cells": ["FADU", "CAL27", "HEK293T", "JHU011", "CB17"]}
+{"pmid": "37798649", "cells": ["PLKO1PURO", "LV105"]}
+{"pmid": "37799877", "cells": ["HSC2", "SCC25"]}
+{"pmid": "37799908", "cells": ["SCC15", "CAL27"]}
+{"pmid": "37810145", "cells": ["SCC4", "FADU"]}
+{"pmid": "37816718", "cells": ["FDLSC1", "TU686"]}
+{"pmid": "37563111", "cells": ["SCC25"]}
+{"pmid": "37563869", "cells": ["SCC9", "SCC15"]}
+{"pmid": "37575280", "cells": []}
+{"pmid": "37589542", "cells": []}
+{"pmid": "37604640", "cells": ["ROC3", "C57BL6J", "ROC3TUMOR", "NTC"]}
+{"pmid": "37607974", "cells": ["HEK293"]}
+{"pmid": "37608377", "cells": []}
+{"pmid": "37615536", "cells": ["HSC3", "CAL33", "SHMETTL14"]}
+{"pmid": "37623213", "cells": ["CA922", "SAS"]}
+{"pmid": "37627167", "cells": ["HSC2", "CA922"]}
+{"pmid": "37653021", "cells": []}
+{"pmid": "37661238", "cells": []}
+{"pmid": "37664151", "cells": ["TE1", "ECA109", "BALBC"]}
+{"pmid": "37668846", "cells": ["CAL27"]}
+{"pmid": "37670974", "cells": ["CAL27", "SCC4"]}
+{"pmid": "37685910", "cells": ["SCC25", "SHCTL", "293FT"]}
+{"pmid": "37686653", "cells": []}
+{"pmid": "37434235", "cells": ["JHU011", "FADU", "TU686"]}
+{"pmid": "37443469", "cells": []}
+{"pmid": "37443802", "cells": []}
+{"pmid": "37445628", "cells": []}
+{"pmid": "37448822", "cells": []}
+{"pmid": "37461111", "cells": ["HSC3", "CA922", "OECM1", "PLKO1"]}
+{"pmid": "37488176", "cells": ["HEK293F", "HEK293T"]}
+{"pmid": "37490552", "cells": ["SCC23CISR", "SCC1CISR", "CAL27CISR"]}
+{"pmid": "37491232", "cells": ["SCC15", "HSC3"]}
+{"pmid": "37496599", "cells": ["MOC1", "HSC3"]}
+{"pmid": "37501404", "cells": []}
+{"pmid": "37505773", "cells": []}
+{"pmid": "37505777", "cells": []}
+{"pmid": "37525222", "cells": ["FADU", "CAL33"]}
+{"pmid": "37547757", "cells": ["FADU"]}
+{"pmid": "37234316", "cells": []}
+{"pmid": "37238941", "cells": []}
+{"pmid": "37242484", "cells": []}
+{"pmid": "37244352", "cells": ["VUSCC147", "293FT", "UDSCC2", "MKL2", "BJ", "BJHTERT"]}
+{"pmid": "37267946", "cells": ["HEP3"]}
+{"pmid": "37272017", "cells": ["CAL27", "SCC25"]}
+{"pmid": "37274097", "cells": []}
+{"pmid": "37309001", "cells": ["KOSC3", "SCC4"]}
+{"pmid": "37311054", "cells": ["FADU", "MOC1"]}
+{"pmid": "37341071", "cells": ["SAS"]}
+{"pmid": "37367038", "cells": []}
+{"pmid": "37367068", "cells": []}
+{"pmid": "37371123", "cells": []}
+{"pmid": "37372460", "cells": ["HELA"]}
+{"pmid": "37396898", "cells": ["TE10", "TE11", "TE01", "VC415S"]}
+{"pmid": "37398901", "cells": ["HSC3", "SCC25"]}
+{"pmid": "37401236", "cells": ["HN6", "CAL27", "293T"]}
+{"pmid": "37415741", "cells": ["CAL27"]}
+{"pmid": "37064086", "cells": ["CAL27", "FADU"]}
+{"pmid": "37076985", "cells": ["CAL27", "SCC9"]}
+{"pmid": "37090107", "cells": ["TU212", "HEP2"]}
+{"pmid": "37131152", "cells": []}
+{"pmid": "37132640", "cells": ["LNMTCA8113"]}
+{"pmid": "37134043", "cells": ["FADU", "CNE2"]}
+{"pmid": "37138336", "cells": ["FADU", "SCC15", "OE", "NC"]}
+{"pmid": "37144504", "cells": ["YD9"]}
+{"pmid": "37163587", "cells": []}
+{"pmid": "37174688", "cells": []}
+{"pmid": "37175975", "cells": []}
+{"pmid": "37179120", "cells": ["SGC7901"]}
+{"pmid": "37180052", "cells": []}
+{"pmid": "37203400", "cells": ["CAL27", "HSC6"]}
+{"pmid": "37215982", "cells": ["AMCHN8", "TU177", "BALBC"]}
+{"pmid": "37226100", "cells": []}
+{"pmid": "37231058", "cells": []}
+{"pmid": "36896786", "cells": []}
+{"pmid": "36899380", "cells": ["CAL27", "SFB"]}
+{"pmid": "36899869", "cells": ["SCC9", "CAL33", "CAL27", "SIRNAEREG"]}
+{"pmid": "36902006", "cells": []}
+{"pmid": "36929425", "cells": ["SCC15", "293T"]}
+{"pmid": "36970727", "cells": ["HACAT"]}
+{"pmid": "36979768", "cells": []}
+{"pmid": "36982384", "cells": ["FADU"]}
+{"pmid": "36983005", "cells": []}
+{"pmid": "37006878", "cells": ["SCC4"]}
+{"pmid": "37024453", "cells": ["CAL33", "HSC4", "HN6"]}
+{"pmid": "37046664", "cells": ["CAL27", "HN5"]}
+{"pmid": "37055579", "cells": ["UMSCC22A", "UPCISCC090", "SCC090", "UPCI"]}
+{"pmid": "36742137", "cells": ["TU686"]}
+{"pmid": "36745547", "cells": []}
+{"pmid": "36761002", "cells": ["HSC3"]}
+{"pmid": "36761830", "cells": []}
+{"pmid": "36765028", "cells": []}
+{"pmid": "36765563", "cells": ["FADU", "DETRIOT562", "DETROIT562"]}
+{"pmid": "36765696", "cells": ["LSL"]}
+{"pmid": "36785765", "cells": ["CAL27", "SCC9"]}
+{"pmid": "36797232", "cells": []}
+{"pmid": "36802384", "cells": []}
+{"pmid": "36814557", "cells": []}
+{"pmid": "36825596", "cells": ["HN22", "HSC4"]}
+{"pmid": "36831373", "cells": ["UMSCC74A", "UMSCC47", "UMSCC1"]}
+{"pmid": "36831501", "cells": ["HELA"]}
+{"pmid": "36846407", "cells": []}
+{"pmid": "36852700", "cells": ["AMCHN8", "TU177"]}
+{"pmid": "36864434", "cells": ["RPMI2650", "DETROIT562", "D11"]}
+{"pmid": "36867660", "cells": ["SCC2", "SCC152", "MEERL"]}
+{"pmid": "36890567", "cells": ["HSC3", "HSC4"]}
+{"pmid": "36613780", "cells": ["HOC621", "PLKO1PURO", "PLKO1643", "PLKO1647", "PLKO1"]}
+{"pmid": "36615502", "cells": []}
+{"pmid": "36635327", "cells": ["CAL33", "UMSCC29"]}
+{"pmid": "36635487", "cells": []}
+{"pmid": "36639629", "cells": []}
+{"pmid": "36643221", "cells": ["CAL27", "SCC9"]}
+{"pmid": "36643258", "cells": ["SCC15", "SCC25"]}
+{"pmid": "36643266", "cells": ["OECM1", "CA922"]}
+{"pmid": "36650344", "cells": ["CAL27", "AW13516", "AW8507", "293FT", "AW8507MMP10"]}
+{"pmid": "36661680", "cells": ["KOSC2", "HSC2"]}
+{"pmid": "36672272", "cells": []}
+{"pmid": "36674697", "cells": ["PC3", "FRT"]}
+{"pmid": "36674758", "cells": []}
+{"pmid": "36674806", "cells": []}
+{"pmid": "36678795", "cells": []}
+{"pmid": "36689560", "cells": ["HN30R8"]}
+{"pmid": "36698390", "cells": ["HN12", "NOK", "JHU022"]}
+{"pmid": "36713524", "cells": ["HSC3", "SCC9"]}
+{"pmid": "36713577", "cells": ["SCC15"]}
+{"pmid": "36714373", "cells": ["SIHA", "HELA"]}
+{"pmid": "36474192", "cells": ["SCC4", "HSC4"]}
+{"pmid": "36474273", "cells": []}
+{"pmid": "36478908", "cells": ["ISHIKAWA", "RL952", "ISHIWAKA"]}
+{"pmid": "36500345", "cells": ["CA922"]}
+{"pmid": "36506509", "cells": []}
+{"pmid": "36510682", "cells": ["SAS"]}
+{"pmid": "36515567", "cells": ["FADU", "SCC9"]}
+{"pmid": "36528556", "cells": ["SCC25", "CAL27", "HEK293T"]}
+{"pmid": "36531252", "cells": ["CAL27", "SCC9"]}
+{"pmid": "36535926", "cells": ["CAL27R", "SCC25R"]}
+{"pmid": "36537293", "cells": ["TEX"]}
+{"pmid": "36552049", "cells": []}
+{"pmid": "36555553", "cells": ["FADU"]}
+{"pmid": "36558560", "cells": []}
+{"pmid": "36559766", "cells": []}
+{"pmid": "36600652", "cells": ["SCC7", "THP1"]}
+{"pmid": "36611972", "cells": ["ERLR5", "HSC3", "ERLR10"]}
+{"pmid": "36612306", "cells": ["TAGRFP2A", "U6", "UDSCC1"]}
+{"pmid": "36333293", "cells": ["SCC090", "SCC152", "SCC154"]}
+{"pmid": "36335317", "cells": ["BHY", "HSC3"]}
+{"pmid": "36336972", "cells": ["CAL27", "SCC25LV", "SCC25", "SCC4", "SCC9"]}
+{"pmid": "36340029", "cells": ["SCC9", "HUVEC"]}
+{"pmid": "36340608", "cells": []}
+{"pmid": "36347825", "cells": ["SNU46", "SNU899"]}
+{"pmid": "36352396", "cells": ["CAL27"]}
+{"pmid": "36359803", "cells": ["FADU", "CAL27", "HEK293T"]}
+{"pmid": "36376957", "cells": ["HSC3"]}
+{"pmid": "36376983", "cells": []}
+{"pmid": "36382092", "cells": []}
+{"pmid": "36382555", "cells": ["CAL27", "HSC6"]}
+{"pmid": "36403504", "cells": ["HN30", "CAL27"]}
+{"pmid": "36411963", "cells": ["SCC25"]}
+{"pmid": "36412101", "cells": ["HNE1", "HONE1"]}
+{"pmid": "36429032", "cells": ["CAL27", "293T", "CAL27A", "SCC25A", "PGL3"]}
+{"pmid": "36459552", "cells": ["HEP3"]}
+{"pmid": "36467895", "cells": ["KB1P", "KB1PM5", "HEK293FT", "FVBN"]}
+{"pmid": "36468944", "cells": ["CAL27", "SCC4"]}
+{"pmid": "36247015", "cells": ["SCC38"]}
+{"pmid": "36248798", "cells": ["TU686", "TU177", "HACAT", "TU177AND"]}
+{"pmid": "36267746", "cells": ["CAL27", "DOK", "SCC15"]}
+{"pmid": "36275891", "cells": []}
+{"pmid": "36276268", "cells": []}
+{"pmid": "36276496", "cells": ["CAL27"]}
+{"pmid": "36277988", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "36285482", "cells": []}
+{"pmid": "36290705", "cells": []}
+{"pmid": "36290795", "cells": []}
+{"pmid": "36291696", "cells": ["OSCC3"]}
+{"pmid": "36299321", "cells": []}
+{"pmid": "36299336", "cells": []}
+{"pmid": "36299342", "cells": ["HCMSQCC010"]}
+{"pmid": "36299346", "cells": []}
+{"pmid": "36303939", "cells": []}
+{"pmid": "36313419", "cells": ["HSC3"]}
+{"pmid": "36314970", "cells": ["CASKI", "AKC2"]}
+{"pmid": "36328378", "cells": []}
+{"pmid": "36124629", "cells": ["FADU"]}
+{"pmid": "36140650", "cells": []}
+{"pmid": "36142607", "cells": ["HSC3", "HSC4", "HSC3TUMORS"]}
+{"pmid": "36147539", "cells": ["FADU", "58F"]}
+{"pmid": "36158698", "cells": []}
+{"pmid": "36158873", "cells": []}
+{"pmid": "36167542", "cells": ["SCC9", "SCC25"]}
+{"pmid": "36169922", "cells": ["HN31", "FADU"]}
+{"pmid": "36175877", "cells": ["THP1", "HL60"]}
+{"pmid": "36182968", "cells": ["SCC45FUR", "H3575FUR", "5FUR", "PDC2"]}
+{"pmid": "36185289", "cells": []}
+{"pmid": "36187775", "cells": []}
+{"pmid": "36192808", "cells": []}
+{"pmid": "36197602", "cells": ["TU686", "TU212"]}
+{"pmid": "36203433", "cells": []}
+{"pmid": "36211811", "cells": ["HN6", "CAL27"]}
+{"pmid": "36217202", "cells": ["MEFS", "FADU", "HEK293T", "NTCT2"]}
+{"pmid": "36217758", "cells": ["FADU", "TU177"]}
+{"pmid": "36218231", "cells": ["FADU"]}
+{"pmid": "36231010", "cells": ["OECM1"]}
+{"pmid": "36012578", "cells": []}
+{"pmid": "36016581", "cells": ["HSC6", "CAL27", "SH"]}
+{"pmid": "36039933", "cells": ["SCC25", "CAL27"]}
+{"pmid": "36045752", "cells": ["FADU"]}
+{"pmid": "36050634", "cells": []}
+{"pmid": "36053327", "cells": []}
+{"pmid": "36069832", "cells": ["SIUBE2C", "CAL27", "SIUBE", "SICON", "BALBC"]}
+{"pmid": "36074434", "cells": ["SCC9"]}
+{"pmid": "36076232", "cells": ["FADU", "KYSE30"]}
+{"pmid": "36077112", "cells": ["FADU", "SNU1041", "HEP2", "YD8", "FADULUC"]}
+{"pmid": "36077689", "cells": ["CAL27", "SCC47", "CAL27E6E7"]}
+{"pmid": "36077722", "cells": ["CAL27"]}
+{"pmid": "36081907", "cells": ["JHU011", "AMCHN8"]}
+{"pmid": "36092922", "cells": ["CAL27", "HSC3"]}
+{"pmid": "36102310", "cells": ["SACCLM", "SACC"]}
+{"pmid": "36105241", "cells": ["CAL27", "FADU"]}
+{"pmid": "36119473", "cells": ["CAL27"]}
+{"pmid": "35902728", "cells": ["MCF7", "HCT116", "U343", "HEK293T", "TREX293", "SKMEL13", "HEK"]}
+{"pmid": "35904180", "cells": ["SCC9", "CAL27", "293"]}
+{"pmid": "35906577", "cells": ["SCC9"]}
+{"pmid": "35912234", "cells": []}
+{"pmid": "35920070", "cells": []}
+{"pmid": "35925599", "cells": ["HELAO3"]}
+{"pmid": "35929142", "cells": ["CAL27", "JHU011"]}
+{"pmid": "35931323", "cells": []}
+{"pmid": "35931679", "cells": ["CAL27", "HEK293T", "FADU"]}
+{"pmid": "35945195", "cells": ["SCC9", "CAL33", "SIGENOMED001210", "SSC9"]}
+{"pmid": "35954197", "cells": []}
+{"pmid": "35955957", "cells": []}
+{"pmid": "35974187", "cells": ["2095SC", "JSCC2"]}
+{"pmid": "35982489", "cells": []}
+{"pmid": "36001136", "cells": []}
+{"pmid": "36012104", "cells": []}
+{"pmid": "36012290", "cells": ["CNE2", "AMCHN8", "CAL33"]}
+{"pmid": "35794984", "cells": ["TU212", "HEP2"]}
+{"pmid": "35798794", "cells": ["FUCCI", "SASFUCCI", "HSC3"]}
+{"pmid": "35806488", "cells": ["FADU", "HN13"]}
+{"pmid": "35813464", "cells": []}
+{"pmid": "35813468", "cells": ["HSC3", "DU145"]}
+{"pmid": "35814364", "cells": ["BJ1", "MEFS"]}
+{"pmid": "35818500", "cells": ["SCC15", "FADU"]}
+{"pmid": "35837069", "cells": []}
+{"pmid": "35850701", "cells": ["HCT116", "H460", "MDAMB231", "UMSCC3"]}
+{"pmid": "35850748", "cells": ["FADU", "SCC9"]}
+{"pmid": "35851058", "cells": []}
+{"pmid": "35854245", "cells": ["FADU", "SCC9"]}
+{"pmid": "35859006", "cells": ["SASDELTA"]}
+{"pmid": "35873456", "cells": ["SCC9", "CAL27"]}
+{"pmid": "35875097", "cells": []}
+{"pmid": "35875099", "cells": ["IHOK"]}
+{"pmid": "35886008", "cells": ["S2", "SAS", "SA3"]}
+{"pmid": "35890188", "cells": []}
+{"pmid": "35664801", "cells": ["FADU"]}
+{"pmid": "35682782", "cells": ["NPC039", "NPCBM"]}
+{"pmid": "35692501", "cells": ["CAL27"]}
+{"pmid": "35706019", "cells": ["HSC3", "C9IV3"]}
+{"pmid": "35706794", "cells": []}
+{"pmid": "35707206", "cells": []}
+{"pmid": "35710803", "cells": []}
+{"pmid": "35713706", "cells": ["HTERT"]}
+{"pmid": "35714327", "cells": []}
+{"pmid": "35717565", "cells": ["HSC3", "CAL27"]}
+{"pmid": "35719921", "cells": ["HSC4", "UDSCC2"]}
+{"pmid": "35720042", "cells": []}
+{"pmid": "35723362", "cells": []}
+{"pmid": "35725568", "cells": ["MOC2TUMORS", "MEER", "MOC2", "CUHN013", "LY2"]}
+{"pmid": "35750900", "cells": []}
+{"pmid": "35756756", "cells": ["SASVO3", "SASM5"]}
+{"pmid": "35768510", "cells": ["VDH01", "FADU", "VDH15", "SCC25"]}
+{"pmid": "35771152", "cells": ["FADU"]}
+{"pmid": "35773668", "cells": ["HN30", "HN4", "HN30DDP", "HN4DDP"]}
+{"pmid": "35774603", "cells": []}
+{"pmid": "35530351", "cells": []}
+{"pmid": "35563740", "cells": ["CA922", "SAS"]}
+{"pmid": "35566188", "cells": []}
+{"pmid": "35571245", "cells": ["HSC3", "CAL27"]}
+{"pmid": "35571614", "cells": ["MCF7", "SKMES1"]}
+{"pmid": "35586208", "cells": ["CAL27", "SCC9"]}
+{"pmid": "35595823", "cells": ["CAL27", "UMSCC22A"]}
+{"pmid": "35600164", "cells": []}
+{"pmid": "35607361", "cells": []}
+{"pmid": "35613852", "cells": ["CA922"]}
+{"pmid": "35615976", "cells": ["CAL27", "PC3", "S2"]}
+{"pmid": "35624705", "cells": []}
+{"pmid": "35629265", "cells": ["CA922", "CAL27", "HSC3"]}
+{"pmid": "35631164", "cells": []}
+{"pmid": "35635053", "cells": ["CAL27", "SCC25"]}
+{"pmid": "35646625", "cells": ["HN30", "HN6"]}
+{"pmid": "35649133", "cells": ["HSC3ARE9", "HSC3"]}
+{"pmid": "35657703", "cells": ["CAL27", "HN4", "LM22B", "LENTI"]}
+{"pmid": "35660629", "cells": ["NRC03", "CAL27"]}
+{"pmid": "35430547", "cells": ["FADU"]}
+{"pmid": "35434335", "cells": ["HSC3", "SCC25"]}
+{"pmid": "35435130", "cells": ["HEP2", "TU212"]}
+{"pmid": "35443748", "cells": ["SCC9DDP", "SCC9"]}
+{"pmid": "35449073", "cells": ["CAL27", "SCC25", "PLKO1"]}
+{"pmid": "35459206", "cells": ["CAL27", "FADU"]}
+{"pmid": "35462576", "cells": ["CAL27", "HN6"]}
+{"pmid": "35463065", "cells": ["HSC6"]}
+{"pmid": "35477537", "cells": ["SHKMT2D", "SCC25", "SCC4", "CAL27"]}
+{"pmid": "35481460", "cells": ["UM1", "HN4", "HSC3", "HSC6"]}
+{"pmid": "35492395", "cells": []}
+{"pmid": "35493294", "cells": ["H157", "CAL27"]}
+{"pmid": "35494000", "cells": ["CAL27", "BALBC", "CHRDL1CAL27", "OV"]}
+{"pmid": "35497937", "cells": ["HSC2", "CA922", "HKO"]}
+{"pmid": "35502885", "cells": ["AMCHN8", "TU686", "16HBE", "LSCC"]}
+{"pmid": "35504112", "cells": ["UMSCC11A", "UMSCC74A", "UMSCC47", "93VU147T", "VU147T"]}
+{"pmid": "35506252", "cells": ["OC3", "SAS"]}
+{"pmid": "35513871", "cells": ["SCC15", "SCC25"]}
+{"pmid": "35524329", "cells": ["SCC25", "TCA83"]}
+{"pmid": "35348191", "cells": ["CAL27", "A549"]}
+{"pmid": "35350568", "cells": ["HSC4", "HN6"]}
+{"pmid": "35365193", "cells": []}
+{"pmid": "35365934", "cells": ["UMSCC11B", "UMSCC11A", "11B", "UMSCC11AAND11B"]}
+{"pmid": "35366893", "cells": ["TU212", "LCC", "BALBC"]}
+{"pmid": "35373517", "cells": []}
+{"pmid": "35378133", "cells": ["NOKELDR", "293T"]}
+{"pmid": "35387352", "cells": ["SCC15", "SW480"]}
+{"pmid": "35388989", "cells": []}
+{"pmid": "35389764", "cells": ["SCC4", "HN30"]}
+{"pmid": "35393416", "cells": ["CAL27"]}
+{"pmid": "35397613", "cells": ["UMSCC17B", "HN31", "17BR10NM", "17B", "17BLVNON", "17BR", "17BLVDELTANP63ALPHA"]}
+{"pmid": "35403343", "cells": ["CAL27", "HN6", "SCC9"]}
+{"pmid": "35409173", "cells": ["SAS", "SA3"]}
+{"pmid": "35415372", "cells": []}
+{"pmid": "35419461", "cells": ["HEP2", "TU212"]}
+{"pmid": "35428233", "cells": ["HSC3", "BHY"]}
+{"pmid": "35428778", "cells": ["FADU"]}
+{"pmid": "35249111", "cells": []}
+{"pmid": "35258410", "cells": ["CAL27", "SCC25"]}
+{"pmid": "35260638", "cells": ["58F", "HNE2"]}
+{"pmid": "35261819", "cells": ["HEP2", "HLCS", "TU177", "HEP2TU177"]}
+{"pmid": "35264874", "cells": ["HN6", "HN4"]}
+{"pmid": "35267186", "cells": ["UMSCC22B", "UMSCC1", "22B"]}
+{"pmid": "35269669", "cells": []}
+{"pmid": "35287752", "cells": ["HEP2", "SAS", "FADU"]}
+{"pmid": "35290903", "cells": ["HN12", "HN2"]}
+{"pmid": "35292516", "cells": []}
+{"pmid": "35296653", "cells": ["OECM1", "293T"]}
+{"pmid": "35299733", "cells": ["BHY", "FADU"]}
+{"pmid": "35299748", "cells": ["SCC25", "CAL27"]}
+{"pmid": "35313071", "cells": ["HSC3"]}
+{"pmid": "35316145", "cells": []}
+{"pmid": "35327630", "cells": []}
+{"pmid": "35332604", "cells": ["HSC3"]}
+{"pmid": "35333683", "cells": ["CAL27"]}
+{"pmid": "35337176", "cells": []}
+{"pmid": "35342401", "cells": ["TSCCA", "CAL27"]}
+{"pmid": "35156507", "cells": ["UM1", "HSC2"]}
+{"pmid": "35156537", "cells": ["TU212", "AMCHN8"]}
+{"pmid": "35163171", "cells": []}
+{"pmid": "35164673", "cells": ["CAL27", "SCC9", "SCC25"]}
+{"pmid": "35177067", "cells": ["MECSRCPDPN", "MEC"]}
+{"pmid": "35177638", "cells": ["HN6", "SCC9"]}
+{"pmid": "35203529", "cells": []}
+{"pmid": "35205828", "cells": []}
+{"pmid": "35207525", "cells": ["YD38", "SAS"]}
+{"pmid": "35210436", "cells": ["THP1", "HEP2", "FADU", "BALBC"]}
+{"pmid": "35211755", "cells": ["SAOS2", "HOS"]}
+{"pmid": "35216636", "cells": ["UMSCC17A"]}
+{"pmid": "35223452", "cells": ["UMHMC2"]}
+{"pmid": "35236250", "cells": ["LSC1", "HEP2"]}
+{"pmid": "35237504", "cells": ["UM1", "CAL27"]}
+{"pmid": "35241153", "cells": []}
+{"pmid": "35053491", "cells": []}
+{"pmid": "35054231", "cells": []}
+{"pmid": "35060189", "cells": ["SCC4", "HSC3"]}
+{"pmid": "35069872", "cells": ["SCC9"]}
+{"pmid": "35087744", "cells": ["LEUK1"]}
+{"pmid": "35087800", "cells": ["CAL27", "SCC9"]}
+{"pmid": "35088888", "cells": ["CAL27"]}
+{"pmid": "35093151", "cells": ["HN17", "HN12", "PURO", "3A"]}
+{"pmid": "35116073", "cells": ["HN8", "FADU", "BALB"]}
+{"pmid": "35116281", "cells": ["TCA8113"]}
+{"pmid": "35116360", "cells": ["HSC3"]}
+{"pmid": "35116471", "cells": ["SCC25", "CAL27"]}
+{"pmid": "35123188", "cells": []}
+{"pmid": "35143052", "cells": ["CAL27", "SCC25", "SCC15", "SCC25SHCDK5"]}
+{"pmid": "35144669", "cells": ["UDSCC2", "UPCISCC154", "UMSCC104", "UMSCC18"]}
+{"pmid": "35153296", "cells": []}
+{"pmid": "35154446", "cells": ["HSC2"]}
+{"pmid": "35154483", "cells": []}
+{"pmid": "34944919", "cells": ["CA922", "HO1N1"]}
+{"pmid": "34958113", "cells": ["SNU1041", "SNU1076"]}
+{"pmid": "34967281", "cells": ["SCC25", "CAL27"]}
+{"pmid": "34974809", "cells": ["TU686", "TU177"]}
+{"pmid": "34976139", "cells": ["CAL27"]}
+{"pmid": "34977030", "cells": ["CAL27", "CAL27AND2B1", "2B1"]}
+{"pmid": "34991683", "cells": ["UM1", "HSC4"]}
+{"pmid": "34992682", "cells": ["HSC2", "HSC3"]}
+{"pmid": "34997070", "cells": ["VU1365T", "VU1365", "11Q222", "RPE1"]}
+{"pmid": "35003347", "cells": ["CAL27SHZNF750", "CAL27OEZNF750", "CAL27", "293T", "CAL27OECON", "CAL27SHCON"]}
+{"pmid": "35003358", "cells": ["SUNE1", "610B"]}
+{"pmid": "35008337", "cells": ["CA922", "HSC3", "TSU"]}
+{"pmid": "35008354", "cells": []}
+{"pmid": "35011685", "cells": []}
+{"pmid": "35028023", "cells": ["CA922", "OECM1"]}
+{"pmid": "35036064", "cells": ["HN4"]}
+{"pmid": "35051616", "cells": ["HN4", "LEUK1", "LEUK1HN4"]}
+{"pmid": "35053444", "cells": ["UMSCC47", "HPV16E6E7"]}
+{"pmid": "34874578", "cells": ["CAL27", "HN6"]}
+{"pmid": "34874595", "cells": ["HSC4"]}
+{"pmid": "34875457", "cells": []}
+{"pmid": "34894384", "cells": ["SASR", "SAS", "HSC2"]}
+{"pmid": "34900689", "cells": ["CAL33", "HSC3", "OECTRL", "OEMETTL14"]}
+{"pmid": "34901284", "cells": ["AMCHN8", "HEP2", "HEK293T"]}
+{"pmid": "34901390", "cells": ["SCC9", "SCC25", "SCC7"]}
+{"pmid": "34904929", "cells": ["MEF", "UTSCC5"]}
+{"pmid": "34905435", "cells": ["PCI37B", "PCI37A", "PCI37AB"]}
+{"pmid": "34906149", "cells": ["SCC9", "CAL27"]}
+{"pmid": "34906193", "cells": ["HN12", "HN6", "HN31"]}
+{"pmid": "34912458", "cells": ["SCC25", "TSCCA"]}
+{"pmid": "34922580", "cells": ["HN6", "HN4"]}
+{"pmid": "34930262", "cells": ["HN6", "CAL27"]}
+{"pmid": "34930321", "cells": []}
+{"pmid": "34938318", "cells": ["PANC1"]}
+{"pmid": "34939978", "cells": ["CTSC3", "CAL27"]}
+{"pmid": "34785906", "cells": ["FADU", "DETROIT562"]}
+{"pmid": "34790046", "cells": ["HSC4CISR", "CAL27CISR", "CISR"]}
+{"pmid": "34790743", "cells": ["CAL27", "TCA8113"]}
+{"pmid": "34803666", "cells": ["CAL27", "SCC25"]}
+{"pmid": "34812471", "cells": ["HSC3"]}
+{"pmid": "34812843", "cells": ["HEK293T", "HEP3", "THEP3"]}
+{"pmid": "34815759", "cells": ["CAL27"]}
+{"pmid": "34830108", "cells": ["TW26"]}
+{"pmid": "34830778", "cells": ["KOSC3", "OECM1", "SAS"]}
+{"pmid": "34847839", "cells": ["CAL27"]}
+{"pmid": "34847866", "cells": []}
+{"pmid": "34850540", "cells": []}
+{"pmid": "34850551", "cells": ["TU212", "LSCC", "AMCHN8"]}
+{"pmid": "34853532", "cells": ["FADU"]}
+{"pmid": "34859260", "cells": ["SCC9"]}
+{"pmid": "34859261", "cells": ["SCC15", "CAL27", "LV"]}
+{"pmid": "34862248", "cells": []}
+{"pmid": "34872450", "cells": ["FADU"]}
+{"pmid": "34698001", "cells": ["CAL27", "SCC9"]}
+{"pmid": "34703127", "cells": []}
+{"pmid": "34703311", "cells": ["CAL27"]}
+{"pmid": "34707118", "cells": ["SCC25", "FADU"]}
+{"pmid": "34709988", "cells": ["BHY", "HSC4"]}
+{"pmid": "34725466", "cells": ["HN6", "HEK293A", "HCC827"]}
+{"pmid": "34733782", "cells": ["SAS", "FADU", "CGHNC9"]}
+{"pmid": "34733975", "cells": ["SCC25"]}
+{"pmid": "34734007", "cells": []}
+{"pmid": "34738477", "cells": ["TCA8113"]}
+{"pmid": "34738503", "cells": ["HSC3", "CAL27", "SH"]}
+{"pmid": "34738627", "cells": ["HSC4", "HSC3M3", "LK2", "EBC1"]}
+{"pmid": "34741382", "cells": ["SCC9", "CAL27"]}
+{"pmid": "34749765", "cells": ["HN4", "HN4PCC"]}
+{"pmid": "34761117", "cells": []}
+{"pmid": "34769388", "cells": []}
+{"pmid": "34769467", "cells": ["CAL27", "FRT"]}
+{"pmid": "34771681", "cells": []}
+{"pmid": "34772357", "cells": ["CAL27", "FADU"]}
+{"pmid": "34781814", "cells": ["CAL27", "SCC9"]}
+{"pmid": "34616729", "cells": ["BICR10", "H157"]}
+{"pmid": "34620126", "cells": ["SCC25", "CAL27"]}
+{"pmid": "34621315", "cells": []}
+{"pmid": "34630710", "cells": ["SCC25", "CAL27"]}
+{"pmid": "34631545", "cells": ["CAL27", "SCC4", "HEK293T"]}
+{"pmid": "34632073", "cells": ["SCC55"]}
+{"pmid": "34638315", "cells": ["PICAKO36"]}
+{"pmid": "34641907", "cells": ["FADU", "HN4", "CAL27", "HN6"]}
+{"pmid": "34650128", "cells": ["HSC3", "CA922", "KON"]}
+{"pmid": "34659518", "cells": ["SCC9"]}
+{"pmid": "34663785", "cells": ["HSC3", "FADU", "OECM1"]}
+{"pmid": "34663837", "cells": ["SCC9"]}
+{"pmid": "34667150", "cells": ["HSC6", "CAL27"]}
+{"pmid": "34680369", "cells": []}
+{"pmid": "34681218", "cells": ["SCC9", "CA922"]}
+{"pmid": "34681812", "cells": ["FADU", "KB"]}
+{"pmid": "34681918", "cells": []}
+{"pmid": "34685613", "cells": []}
+{"pmid": "34689150", "cells": ["UMSCC1"]}
+{"pmid": "34689153", "cells": ["HN12", "HN30"]}
+{"pmid": "34500779", "cells": []}
+{"pmid": "34503136", "cells": []}
+{"pmid": "34505628", "cells": ["CAL27", "SCC25"]}
+{"pmid": "34512323", "cells": []}
+{"pmid": "34514096", "cells": ["TU177", "FDLSC1", "LSCC"]}
+{"pmid": "34519570", "cells": ["TCA8113"]}
+{"pmid": "34527589", "cells": ["PC3", "TRAMPC2"]}
+{"pmid": "34534222", "cells": []}
+{"pmid": "34539874", "cells": ["SCC9", "UM1"]}
+{"pmid": "34546854", "cells": ["HSC3", "HN4", "HSC35FU", "HSC"]}
+{"pmid": "34556703", "cells": ["DETROIT562", "FADU"]}
+{"pmid": "34586883", "cells": ["HSC3"]}
+{"pmid": "34587874", "cells": ["FADU", "DETROIT562"]}
+{"pmid": "34589618", "cells": ["CA922"]}
+{"pmid": "34598688", "cells": ["AMCHN8", "293T", "DETRIOT562", "TU686", "FADU"]}
+{"pmid": "34606420", "cells": ["SCC4", "HSC3"]}
+{"pmid": "34612783", "cells": ["SCC4", "SCC9"]}
+{"pmid": "34434890", "cells": ["SCC15", "CAL27"]}
+{"pmid": "34435652", "cells": ["H357", "HSC3"]}
+{"pmid": "34439200", "cells": ["HEK293T", "TW15", "SAS", "TW26"]}
+{"pmid": "34439365", "cells": []}
+{"pmid": "34440849", "cells": []}
+{"pmid": "34445346", "cells": ["HSC3"]}
+{"pmid": "34447693", "cells": ["LINC", "HEK293T", "TSCCA", "HNOECHL047"]}
+{"pmid": "34455918", "cells": ["TU212", "TH177"]}
+{"pmid": "34457052", "cells": ["UM2", "CAL27", "293T"]}
+{"pmid": "34457087", "cells": ["CAL27", "HN4"]}
+{"pmid": "34460438", "cells": []}
+{"pmid": "34463208", "cells": ["HSC4", "HSC3"]}
+{"pmid": "34465286", "cells": []}
+{"pmid": "34465721", "cells": []}
+{"pmid": "34476262", "cells": ["CAL27", "SCC9"]}
+{"pmid": "34477479", "cells": ["HSC4"]}
+{"pmid": "34488538", "cells": ["CAL27"]}
+{"pmid": "34498800", "cells": ["HN6", "CAL27"]}
+{"pmid": "34318593", "cells": ["YD38"]}
+{"pmid": "34321243", "cells": []}
+{"pmid": "34336002", "cells": ["FADU", "SCC25"]}
+{"pmid": "34336664", "cells": ["NOKSI", "OKF6"]}
+{"pmid": "34344861", "cells": ["SCC9", "THP1"]}
+{"pmid": "34348789", "cells": ["SCC25", "CAL27"]}
+{"pmid": "34353342", "cells": ["SCC15DDP", "CAL27", "SCC15", "CAL27DDP", "DDP"]}
+{"pmid": "34354944", "cells": []}
+{"pmid": "34355042", "cells": ["CAL27", "SCC7", "TSCCA", "BALBC"]}
+{"pmid": "34356350", "cells": []}
+{"pmid": "34356658", "cells": ["HEK293T"]}
+{"pmid": "34359734", "cells": ["SQ20BCD44LOW"]}
+{"pmid": "34362389", "cells": ["FADU", "CAL27", "DETROIT562"]}
+{"pmid": "34381764", "cells": []}
+{"pmid": "34384029", "cells": ["HSC4"]}
+{"pmid": "34389030", "cells": ["UMSCC47", "UMSCC4", "FADU"]}
+{"pmid": "34391381", "cells": []}
+{"pmid": "34414241", "cells": ["SCC9", "CAL27", "THP1"]}
+{"pmid": "34249686", "cells": ["SCC25", "OML1", "OML1R"]}
+{"pmid": "34249689", "cells": ["MDAMB231", "CASKI", "HELA", "T47D"]}
+{"pmid": "34257531", "cells": ["HEP2", "TU177", "CCK8"]}
+{"pmid": "34257535", "cells": ["SCC25", "CAL27"]}
+{"pmid": "34258151", "cells": ["SCC23", "SCC1"]}
+{"pmid": "34261480", "cells": ["TSCCA", "SCC25"]}
+{"pmid": "34262645", "cells": []}
+{"pmid": "34267554", "cells": ["SCC9", "TSCCA"]}
+{"pmid": "34268253", "cells": []}
+{"pmid": "34277436", "cells": ["SCC15", "SCC9", "SCC4", "FADU"]}
+{"pmid": "34277797", "cells": ["SCC25", "SCC9"]}
+{"pmid": "34282711", "cells": ["SCC25", "CAL27"]}
+{"pmid": "34287578", "cells": ["CAL27", "SCC9", "PCERBMAM", "PEXPRBMAM"]}
+{"pmid": "34288804", "cells": ["SCC9", "CAL27"]}
+{"pmid": "34290225", "cells": ["CAL27", "HN4", "HN30", "293T"]}
+{"pmid": "34294686", "cells": ["FADU", "HN6", "HN6CTRLI", "FADUCTRLI"]}
+{"pmid": "34295808", "cells": ["SCC9"]}
+{"pmid": "34303375", "cells": ["FADU", "CAL27"]}
+{"pmid": "34307149", "cells": ["SAS", "OECM1"]}
+{"pmid": "34157171", "cells": ["CAL27", "HN4", "HB96"]}
+{"pmid": "34158059", "cells": ["TCA83", "CAL27"]}
+{"pmid": "34164473", "cells": []}
+{"pmid": "34164962", "cells": ["SCC9"]}
+{"pmid": "34168502", "cells": ["SCC4", "CAL27"]}
+{"pmid": "34176441", "cells": ["CAL27"]}
+{"pmid": "34189138", "cells": ["CAL27"]}
+{"pmid": "34193130", "cells": ["ISHIKAWA", "HEK293T", "HEC1A"]}
+{"pmid": "34195277", "cells": ["CAL27", "SCC9", "HN30"]}
+{"pmid": "34201116", "cells": []}
+{"pmid": "34201353", "cells": []}
+{"pmid": "34204834", "cells": []}
+{"pmid": "34212035", "cells": ["CAL27"]}
+{"pmid": "34217360", "cells": ["PX478"]}
+{"pmid": "34230226", "cells": ["CAL27", "HN6"]}
+{"pmid": "34239773", "cells": []}
+{"pmid": "34031486", "cells": []}
+{"pmid": "34038200", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "34040530", "cells": []}
+{"pmid": "34058077", "cells": ["NB4R2", "NB4"]}
+{"pmid": "34059618", "cells": ["HSC3", "OTSCC"]}
+{"pmid": "34063134", "cells": []}
+{"pmid": "34067117", "cells": ["UMSCC47", "UTSCC60A"]}
+{"pmid": "34068585", "cells": ["HEP2"]}
+{"pmid": "34070147", "cells": ["DETROIT562", "FADU"]}
+{"pmid": "34072393", "cells": ["A431", "HO1N1"]}
+{"pmid": "34079088", "cells": ["UTSCC5", "CAL33", "FADU"]}
+{"pmid": "34082790", "cells": ["CAL27", "HN30"]}
+{"pmid": "34084214", "cells": []}
+{"pmid": "34093649", "cells": ["CAL27"]}
+{"pmid": "34102907", "cells": ["CAL27"]}
+{"pmid": "34108030", "cells": ["FADU", "HKII"]}
+{"pmid": "34117688", "cells": ["SCC4", "SCC9"]}
+{"pmid": "34124974", "cells": ["TU686", "AMCHN8", "293"]}
+{"pmid": "33897760", "cells": ["CAL27"]}
+{"pmid": "33907571", "cells": ["H357", "SCC9"]}
+{"pmid": "33907850", "cells": ["YD38"]}
+{"pmid": "33935493", "cells": ["TCA8113", "BCACD885"]}
+{"pmid": "33937067", "cells": ["SCC1", "HN6", "MIR21SE"]}
+{"pmid": "33954053", "cells": ["LSC1", "HEP2"]}
+{"pmid": "33962400", "cells": ["FADU", "SCC9", "SCC4"]}
+{"pmid": "33968763", "cells": ["SCC9", "CAL27", "SH"]}
+{"pmid": "33976741", "cells": ["HK1", "FADU", "HEK293"]}
+{"pmid": "33981611", "cells": ["SCC25", "HN4"]}
+{"pmid": "33982769", "cells": ["SCC9", "CAL27"]}
+{"pmid": "33982773", "cells": ["FADU", "SCR"]}
+{"pmid": "33982791", "cells": ["HN30", "CAL27"]}
+{"pmid": "33990215", "cells": ["SACC83"]}
+{"pmid": "34015764", "cells": ["AMCHN8", "HEP2"]}
+{"pmid": "34020639", "cells": ["CAL27", "SCC9", "27"]}
+{"pmid": "33816223", "cells": ["HN30", "CAL27"]}
+{"pmid": "33828938", "cells": ["CAL27", "SCC15"]}
+{"pmid": "33829013", "cells": ["OECM1"]}
+{"pmid": "33833339", "cells": ["SCC084", "SCC131", "PTSC1"]}
+{"pmid": "33833526", "cells": ["CAL27", "FADU"]}
+{"pmid": "33833527", "cells": ["CAL27R", "CAL27", "SSC9", "SCC9R", "SSC9R"]}
+{"pmid": "33834064", "cells": ["CAL27"]}
+{"pmid": "33842552", "cells": []}
+{"pmid": "33846802", "cells": ["CAL27", "SCC25"]}
+{"pmid": "33854048", "cells": ["KYSE30", "ECA109"]}
+{"pmid": "33863325", "cells": ["HN6"]}
+{"pmid": "33864659", "cells": []}
+{"pmid": "33875663", "cells": ["DCAS9", "DETROIT562", "FADU", "HEK293T"]}
+{"pmid": "33880596", "cells": ["CAL27", "SCC9"]}
+{"pmid": "33883256", "cells": ["MOC2", "MOC2TUMORS"]}
+{"pmid": "33888713", "cells": ["CAL27", "DETROIT562"]}
+{"pmid": "33888994", "cells": ["SCC9", "CAL27"]}
+{"pmid": "33760127", "cells": ["SCC9", "CAL27", "CAL27SCC9"]}
+{"pmid": "33760210", "cells": ["FADU"]}
+{"pmid": "33761940", "cells": ["SCC9", "CAL27"]}
+{"pmid": "33762576", "cells": ["CAL27", "SHH19", "SH1720"]}
+{"pmid": "33777094", "cells": ["U87MG", "U251"]}
+{"pmid": "33783864", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "33786612", "cells": ["SCC15"]}
+{"pmid": "33787082", "cells": ["SCC1"]}
+{"pmid": "33789881", "cells": []}
+{"pmid": "33796223", "cells": []}
+{"pmid": "33801853", "cells": []}
+{"pmid": "33803266", "cells": ["UTSCC8"]}
+{"pmid": "33811778", "cells": ["HSC3"]}
+{"pmid": "33814931", "cells": ["CAL27", "SCC15"]}
+{"pmid": "38414469", "cells": ["PANC1", "BXPC3"]}
+{"pmid": "33668795", "cells": []}
+{"pmid": "33673690", "cells": ["CA922"]}
+{"pmid": "33674559", "cells": ["HN9R", "HN9", "HEK293T", "HN9S"]}
+{"pmid": "33691750", "cells": ["HN30", "HN12", "MTLE"]}
+{"pmid": "33692335", "cells": ["CAL27", "HSC4"]}
+{"pmid": "33692839", "cells": ["SCC9", "HSC3", "SCC9DDP", "HSC3DDP", "DDP"]}
+{"pmid": "33707952", "cells": ["WSUHN6", "CAL27"]}
+{"pmid": "33714208", "cells": ["AMCHN8", "TU177"]}
+{"pmid": "33715625", "cells": ["HSC6", "OECM1"]}
+{"pmid": "33717256", "cells": ["HSC3", "CAL27", "SCC15", "SCC9"]}
+{"pmid": "33717260", "cells": ["FDLSC1", "FADU"]}
+{"pmid": "33718186", "cells": []}
+{"pmid": "33723221", "cells": ["SCC15", "CAL27", "TSCCA", "293T"]}
+{"pmid": "33729388", "cells": ["CAL27", "SCC9"]}
+{"pmid": "33732637", "cells": ["HSC6"]}
+{"pmid": "33747284", "cells": ["SCC1", "SCC9"]}
+{"pmid": "33753723", "cells": ["CAL27", "SCC25"]}
+{"pmid": "33571522", "cells": ["PARC5"]}
+{"pmid": "33596979", "cells": ["CAL27"]}
+{"pmid": "33598426", "cells": ["A549", "293T"]}
+{"pmid": "33603482", "cells": ["SCC15", "HSC3"]}
+{"pmid": "33613103", "cells": ["CAL27", "HN6", "293T", "CDDPR"]}
+{"pmid": "33613725", "cells": []}
+{"pmid": "33634070", "cells": ["CAL27"]}
+{"pmid": "33637098", "cells": ["CAL27", "TCA83"]}
+{"pmid": "33637103", "cells": ["AMCHN8", "TU212"]}
+{"pmid": "33640903", "cells": []}
+{"pmid": "33649777", "cells": ["DETROIT562"]}
+{"pmid": "33649795", "cells": ["CAL27", "SCC1", "SCC4", "SCC25"]}
+{"pmid": "33650645", "cells": ["SCC9", "PGL3"]}
+{"pmid": "33654431", "cells": []}
+{"pmid": "33658048", "cells": ["CAL27", "SCC9"]}
+{"pmid": "33658625", "cells": ["SCC4", "HSC3"]}
+{"pmid": "33664437", "cells": []}
+{"pmid": "33466636", "cells": []}
+{"pmid": "33469304", "cells": ["DOK", "C57BL6"]}
+{"pmid": "33469675", "cells": ["SCC4", "SCC25", "CAL27", "293T"]}
+{"pmid": "33473104", "cells": ["H3118", "H292", "UMHMC3B"]}
+{"pmid": "33477794", "cells": ["SCC22A", "A549"]}
+{"pmid": "33479203", "cells": ["UMHMC1", "UMHMC3A", "UMHMC3B", "UMHMC"]}
+{"pmid": "33485367", "cells": []}
+{"pmid": "33489877", "cells": ["TU686", "610B"]}
+{"pmid": "33495407", "cells": ["SCC25", "CAL27"]}
+{"pmid": "33505626", "cells": ["OECM1", "CE81TVGH", "SHATG5", "7999"]}
+{"pmid": "33510132", "cells": ["HSC3", "HOK"]}
+{"pmid": "33510805", "cells": []}
+{"pmid": "33519932", "cells": ["SCC15", "CAL27"]}
+{"pmid": "33529999", "cells": ["HN19", "HN19GR"]}
+{"pmid": "33539340", "cells": ["SCC9", "CAL27", "NEO"]}
+{"pmid": "33546122", "cells": []}
+{"pmid": "33553285", "cells": []}
+{"pmid": "33568918", "cells": ["SCC9", "HN4", "SCC15"]}
+{"pmid": "33327874", "cells": ["SCC25", "SCC9"]}
+{"pmid": "33330021", "cells": ["SCC25", "SCC9"]}
+{"pmid": "33332365", "cells": ["ORL136T", "ORL48T", "HTK1K4DT", "PIRES2", "PCLXSN"]}
+{"pmid": "33344223", "cells": ["SCC9"]}
+{"pmid": "33359448", "cells": []}
+{"pmid": "33363013", "cells": ["HN9", "SCC25"]}
+{"pmid": "33376352", "cells": ["HN4", "SCC25"]}
+{"pmid": "33376400", "cells": ["SCC15", "CAL27", "PLKO1"]}
+{"pmid": "33376626", "cells": ["CAL27", "SCC15", "HOKS"]}
+{"pmid": "33384835", "cells": ["HSC6", "SCC9"]}
+{"pmid": "33396303", "cells": ["OECM1", "HSC3"]}
+{"pmid": "33398370", "cells": ["SCC9", "CAL27"]}
+{"pmid": "33434185", "cells": ["PLKO1", "PDC1"]}
+{"pmid": "33436772", "cells": ["LN11", "OECM1"]}
+{"pmid": "33441751", "cells": []}
+{"pmid": "33444335", "cells": ["OSC19", "HOC313", "OSC20", "DN"]}
+{"pmid": "33452311", "cells": []}
+{"pmid": "33466385", "cells": ["RBT3", "OSCC12", "AT84"]}
+{"pmid": "33204330", "cells": ["FADU", "DETROIT562", "HPSCC", "PCMV"]}
+{"pmid": "33209061", "cells": []}
+{"pmid": "33215214", "cells": ["AMCHN8"]}
+{"pmid": "33236530", "cells": ["NOZ", "GBCSD"]}
+{"pmid": "33238517", "cells": ["CGHNC8", "SHSPC25"]}
+{"pmid": "33240783", "cells": ["SCC25", "CAL27", "HEK293"]}
+{"pmid": "33244240", "cells": ["SCC15", "CAL27"]}
+{"pmid": "33255409", "cells": []}
+{"pmid": "33256074", "cells": []}
+{"pmid": "33257729", "cells": []}
+{"pmid": "33260070", "cells": ["CAL27"]}
+{"pmid": "33274210", "cells": ["HN4", "HEP2"]}
+{"pmid": "33280519", "cells": ["HUH7", "YY8103"]}
+{"pmid": "33287379", "cells": []}
+{"pmid": "33297404", "cells": ["NT1", "LNCAP", "HELA"]}
+{"pmid": "33303415", "cells": []}
+{"pmid": "33304845", "cells": []}
+{"pmid": "33312948", "cells": []}
+{"pmid": "33318296", "cells": ["CAL27"]}
+{"pmid": "33117688", "cells": ["HN4", "SAS", "HN6"]}
+{"pmid": "33123251", "cells": ["SCC25"]}
+{"pmid": "33125127", "cells": ["TU686", "TU177"]}
+{"pmid": "33132621", "cells": []}
+{"pmid": "33133138", "cells": []}
+{"pmid": "33138288", "cells": ["PCI13"]}
+{"pmid": "33143574", "cells": ["KB", "CAL27"]}
+{"pmid": "33146672", "cells": ["RPMI2650"]}
+{"pmid": "33149616", "cells": []}
+{"pmid": "33149666", "cells": ["SCC4", "CAL27", "SSC4"]}
+{"pmid": "33167355", "cells": ["CCL138", "CCL138R", "HTB43", "JHU029", "HTB43R", "JHU029R"]}
+{"pmid": "33172332", "cells": ["293T"]}
+{"pmid": "33174521", "cells": ["SCC154"]}
+{"pmid": "33193854", "cells": ["CAL27", "BALBC"]}
+{"pmid": "33193889", "cells": ["SCC4"]}
+{"pmid": "33194991", "cells": []}
+{"pmid": "33204160", "cells": ["SCC9", "CAL29"]}
+{"pmid": "33204328", "cells": []}
+{"pmid": "33007980", "cells": ["OSC20", "SAS"]}
+{"pmid": "33014112", "cells": []}
+{"pmid": "33023572", "cells": ["TSCC1"]}
+{"pmid": "33037177", "cells": ["CAL27", "HN4"]}
+{"pmid": "33038921", "cells": []}
+{"pmid": "33060147", "cells": []}
+{"pmid": "33066224", "cells": ["SCC25", "DETROIT562", "HFFF2", "H357"]}
+{"pmid": "33066414", "cells": []}
+{"pmid": "33090705", "cells": ["SCC9", "UM1", "SCC15", "HSC3", "PGL3"]}
+{"pmid": "33102211", "cells": []}
+{"pmid": "33103475", "cells": ["CAL27"]}
+{"pmid": "33107676", "cells": ["CAL27"]}
+{"pmid": "33108350", "cells": ["MOC1", "UMSCC17A", "SHCASP8", "C57BL6"]}
+{"pmid": "33114727", "cells": []}
+{"pmid": "33116493", "cells": []}
+{"pmid": "33116586", "cells": ["DOK", "LEUK1"]}
+{"pmid": "33116855", "cells": ["SSC25", "SCC9", "SCC25"]}
+{"pmid": "32928102", "cells": ["UM1", "UM2", "SHOLA1", "SIR"]}
+{"pmid": "32938703", "cells": ["NTERT1", "C33A", "TERT1"]}
+{"pmid": "32943917", "cells": ["SCC15", "CAL27"]}
+{"pmid": "32944178", "cells": ["A431SCC"]}
+{"pmid": "32945498", "cells": ["SCC25", "CAL27", "LVPVT1"]}
+{"pmid": "32948007", "cells": []}
+{"pmid": "32948745", "cells": ["CAL27", "HSC6"]}
+{"pmid": "32958684", "cells": ["MOC2", "MOC1"]}
+{"pmid": "32961679", "cells": []}
+{"pmid": "32967107", "cells": ["HSC4", "MEWO", "A375"]}
+{"pmid": "32973958", "cells": ["293T", "SUNE1", "SUNE2"]}
+{"pmid": "32979859", "cells": ["CAL27", "TW206", "FADU"]}
+{"pmid": "32982293", "cells": ["FADU", "CAL27"]}
+{"pmid": "33000261", "cells": ["SAS", "FADU", "293", "RP11156L141"]}
+{"pmid": "33004905", "cells": []}
+{"pmid": "33006432", "cells": ["TE1", "ECA109"]}
+{"pmid": "33007125", "cells": ["PX459"]}
+{"pmid": "32826863", "cells": ["AC1040411", "CAL27", "SCC4"]}
+{"pmid": "32826876", "cells": ["SCC9", "CAL27"]}
+{"pmid": "32831651", "cells": ["YD9", "YD8"]}
+{"pmid": "32831928", "cells": ["SCC15"]}
+{"pmid": "32838760", "cells": ["HEP2", "TU212", "SC"]}
+{"pmid": "32856880", "cells": []}
+{"pmid": "32863766", "cells": ["SCC4", "CAL27"]}
+{"pmid": "32863773", "cells": ["SCC4", "SCC9"]}
+{"pmid": "32878301", "cells": ["CAL27"]}
+{"pmid": "32879299", "cells": ["CAL27"]}
+{"pmid": "32884340", "cells": ["CAL27"]}
+{"pmid": "32884341", "cells": ["CAL27", "SCC9", "DDP"]}
+{"pmid": "32896720", "cells": ["HN6", "HN4", "HN9", "HN3", "HN6CANCER"]}
+{"pmid": "32899202", "cells": []}
+{"pmid": "32899449", "cells": ["SCC4"]}
+{"pmid": "32899792", "cells": ["FRT", "HACAT", "PC3PROSTATECANCER"]}
+{"pmid": "32899896", "cells": ["CA922"]}
+{"pmid": "32901844", "cells": ["CAL27", "UPCISCC154", "CAM"]}
+{"pmid": "32922544", "cells": ["SCC4"]}
+{"pmid": "32731382", "cells": []}
+{"pmid": "32749148", "cells": ["SACCLM"]}
+{"pmid": "32756347", "cells": []}
+{"pmid": "32764438", "cells": []}
+{"pmid": "32766135", "cells": []}
+{"pmid": "32769488", "cells": ["SCC9", "CAL27"]}
+{"pmid": "32773768", "cells": []}
+{"pmid": "32776855", "cells": ["SCC9", "CAL27"]}
+{"pmid": "32783291", "cells": ["TU212", "TU686", "HEK293T", "TU212RESISTANT"]}
+{"pmid": "32784458", "cells": []}
+{"pmid": "32785098", "cells": ["SCC25"]}
+{"pmid": "32792479", "cells": ["HN6", "CAL27"]}
+{"pmid": "32792549", "cells": ["SCC9", "HN12"]}
+{"pmid": "32809144", "cells": ["SCC25", "SCC9", "ACC25", "SCC25CANCER", "SC25"]}
+{"pmid": "32814771", "cells": ["FADU", "SCC15", "SIGENOMED"]}
+{"pmid": "32821162", "cells": ["SCC4", "CAL27"]}
+{"pmid": "32825464", "cells": ["SCC4"]}
+{"pmid": "32825725", "cells": []}
+{"pmid": "32636643", "cells": ["TU686"]}
+{"pmid": "32641093", "cells": ["HSC6", "CAL27"]}
+{"pmid": "32669963", "cells": ["CAL27"]}
+{"pmid": "32669976", "cells": ["OECM1"]}
+{"pmid": "32675387", "cells": ["SCC4", "HEK293"]}
+{"pmid": "32678829", "cells": []}
+{"pmid": "32685019", "cells": ["HN4R", "HN4", "HN3R"]}
+{"pmid": "32685111", "cells": []}
+{"pmid": "32700743", "cells": ["HUVEC"]}
+{"pmid": "32705252", "cells": ["HN6", "HSC3", "293T", "SC79"]}
+{"pmid": "32708897", "cells": ["HELA", "SIHA", "CASKI", "A549", "DELTAE1", "DELTAE3ADV5", "A459LUNGCARCINOMA"]}
+{"pmid": "32712554", "cells": []}
+{"pmid": "32718084", "cells": ["CA922"]}
+{"pmid": "32728068", "cells": ["YD10B", "YD38"]}
+{"pmid": "32497898", "cells": ["SCC35", "FADU", "HELA", "SCC35H14K85R", "SCCHN"]}
+{"pmid": "32507861", "cells": ["012SCC", "TU167", "NSG"]}
+{"pmid": "32517381", "cells": []}
+{"pmid": "32547321", "cells": ["B16F10", "SCC7"]}
+{"pmid": "32549791", "cells": ["CAL27", "SCC4"]}
+{"pmid": "32566006", "cells": ["SCC9"]}
+{"pmid": "32582969", "cells": ["FADU"]}
+{"pmid": "32587255", "cells": ["SCC15"]}
+{"pmid": "32587830", "cells": []}
+{"pmid": "32595733", "cells": []}
+{"pmid": "32606945", "cells": []}
+{"pmid": "32606974", "cells": ["HN30", "HN13", "3FLAG", "PLENTI", "PLENTICMV", "WSUHN13", "WSUHN6", "BALBC"]}
+{"pmid": "32610494", "cells": []}
+{"pmid": "32616847", "cells": []}
+{"pmid": "32621798", "cells": ["SCC9", "BALBC"]}
+{"pmid": "32626925", "cells": ["SCC4", "CAL27"]}
+{"pmid": "32380794", "cells": ["CAL33", "CFBE"]}
+{"pmid": "32382550", "cells": ["SCC15", "CAL27", "YOLKSAC29"]}
+{"pmid": "32390763", "cells": ["CAL27", "SCC25", "CDDP"]}
+{"pmid": "32410389", "cells": ["SCC25"]}
+{"pmid": "32424132", "cells": ["CAL27", "SCC15"]}
+{"pmid": "32432318", "cells": ["TU212"]}
+{"pmid": "32435429", "cells": []}
+{"pmid": "32435511", "cells": ["CAL27CP"]}
+{"pmid": "32437477", "cells": ["BICR22", "SCC17B", "SCC090"]}
+{"pmid": "32440097", "cells": ["SCC15", "HSC3", "293T", "PSPAX2"]}
+{"pmid": "32441651", "cells": []}
+{"pmid": "32451408", "cells": ["UTSCC42B", "UTSCC14", "UTSCC60A", "UTSCC16B", "UTSCC60B", "UTSCC5", "UTSCC15"]}
+{"pmid": "32471980", "cells": []}
+{"pmid": "32475087", "cells": []}
+{"pmid": "32478564", "cells": ["WSUHN4", "CAL27", "WUHN4"]}
+{"pmid": "32487167", "cells": ["TU177", "HEK293T", "FDLSC1"]}
+{"pmid": "32494159", "cells": ["CAL27", "CAL27R", "SCC9", "SCC9R"]}
+{"pmid": "32494165", "cells": ["FADU", "DETROIT562", "SH454"]}
+{"pmid": "32273729", "cells": ["SCC15", "SCC25", "SCC9"]}
+{"pmid": "32276424", "cells": ["CA922", "SAS"]}
+{"pmid": "32284762", "cells": ["CAL27", "TSCCA"]}
+{"pmid": "32307911", "cells": ["HSC6", "SCC25", "HSC3", "SCC9"]}
+{"pmid": "32308804", "cells": ["CAL27"]}
+{"pmid": "32310826", "cells": ["HSC3DR", "LV200C"]}
+{"pmid": "32319550", "cells": ["CAL27", "SCC9", "SI"]}
+{"pmid": "32323833", "cells": ["MCF7", "MCF7R"]}
+{"pmid": "32327629", "cells": ["SCC25", "SCC15", "QLL1"]}
+{"pmid": "32346435", "cells": ["SCC9"]}
+{"pmid": "32352001", "cells": []}
+{"pmid": "32355773", "cells": ["CAL27", "FADU"]}
+{"pmid": "32357409", "cells": []}
+{"pmid": "32368184", "cells": ["58F", "CNE1", "CNE1AND58F"]}
+{"pmid": "32368285", "cells": ["HET1A", "SCC15"]}
+{"pmid": "32377716", "cells": ["HSC3"]}
+{"pmid": "32378714", "cells": ["SCC1", "PGL3"]}
+{"pmid": "32188144", "cells": ["HSC3"]}
+{"pmid": "32194746", "cells": ["CAKI1", "786O"]}
+{"pmid": "32201519", "cells": []}
+{"pmid": "32201523", "cells": ["DETROIT562", "FADU"]}
+{"pmid": "32206093", "cells": ["FADU"]}
+{"pmid": "32216017", "cells": ["LNCAROD", "FADU", "HK1", "TCA8113"]}
+{"pmid": "32218838", "cells": []}
+{"pmid": "32231744", "cells": ["SCC9", "FADU"]}
+{"pmid": "32236893", "cells": ["NOKHTERT", "LIV37K"]}
+{"pmid": "32238162", "cells": ["OECM1", "SCC15"]}
+{"pmid": "32238802", "cells": []}
+{"pmid": "32244515", "cells": []}
+{"pmid": "32264893", "cells": []}
+{"pmid": "32265484", "cells": []}
+{"pmid": "32266031", "cells": ["CAL27"]}
+{"pmid": "35117594", "cells": ["CAL27"]}
+{"pmid": "32090103", "cells": ["SCC15", "CAL27", "SHCAL27", "SHSCC15"]}
+{"pmid": "32098321", "cells": ["HELA", "SH2", "MDAMB231"]}
+{"pmid": "32110043", "cells": ["HSC2", "H157"]}
+{"pmid": "32110810", "cells": ["SCC25", "BICR31", "SCC4"]}
+{"pmid": "32111101", "cells": []}
+{"pmid": "32113162", "cells": ["CAL27", "SCC9"]}
+{"pmid": "32131500", "cells": []}
+{"pmid": "32138771", "cells": ["HNE1", "HONE1"]}
+{"pmid": "32145676", "cells": ["CAL27", "SCC25"]}
+{"pmid": "32149330", "cells": ["M4E", "AMCHN8"]}
+{"pmid": "32162845", "cells": ["UM1", "SCC15"]}
+{"pmid": "32163895", "cells": ["HN4", "CAL27", "LVRC3H2", "293T"]}
+{"pmid": "32166857", "cells": ["FADU"]}
+{"pmid": "32169804", "cells": ["KB", "CAL27"]}
+{"pmid": "32171324", "cells": []}
+{"pmid": "32174793", "cells": ["CA922", "TCA8113"]}
+{"pmid": "32182826", "cells": ["A253"]}
+{"pmid": "31966060", "cells": ["TU686", "TU686CAV1RNAI"]}
+{"pmid": "31970286", "cells": ["TCA8113"]}
+{"pmid": "31982774", "cells": []}
+{"pmid": "31994271", "cells": ["HN13"]}
+{"pmid": "31997506", "cells": ["SCC9", "HIOECS", "HEK293T"]}
+{"pmid": "32009633", "cells": ["TCA8113"]}
+{"pmid": "32012401", "cells": ["HSC2"]}
+{"pmid": "32012873", "cells": []}
+{"pmid": "32014885", "cells": ["TCA8113", "CAL27", "PGL3"]}
+{"pmid": "32021271", "cells": ["SCC9R", "CAL27R", "HEK293T"]}
+{"pmid": "32021276", "cells": []}
+{"pmid": "32021442", "cells": ["CAL27", "TCA8113", "293T"]}
+{"pmid": "32041570", "cells": ["CAL27", "SCC25"]}
+{"pmid": "32063077", "cells": ["JURKAT"]}
+{"pmid": "32082486", "cells": []}
+{"pmid": "32083004", "cells": ["FADU"]}
+{"pmid": "32086839", "cells": ["SCC15", "TSCCA"]}
+{"pmid": "31861233", "cells": ["FADU", "HSC3", "SAS", "TW26", "S2"]}
+{"pmid": "31867267", "cells": ["SCC15", "CAL27"]}
+{"pmid": "31867281", "cells": ["SCC25"]}
+{"pmid": "31897121", "cells": ["FADU"]}
+{"pmid": "31906769", "cells": ["CAL27"]}
+{"pmid": "31911577", "cells": ["OKF6TERT", "16BTNF"]}
+{"pmid": "31921386", "cells": ["SCC4", "293T", "HN4"]}
+{"pmid": "31921691", "cells": ["SCC15", "HSC3"]}
+{"pmid": "31928951", "cells": []}
+{"pmid": "31937294", "cells": ["CAL27", "SCC9", "LN4"]}
+{"pmid": "31938073", "cells": ["UM1", "UMSCC1"]}
+{"pmid": "31942199", "cells": ["KB", "CAL27"]}
+{"pmid": "31781271", "cells": []}
+{"pmid": "31788057", "cells": ["HN12", "CAL27"]}
+{"pmid": "31788442", "cells": ["FADU"]}
+{"pmid": "31789398", "cells": ["HSC4", "CAL27"]}
+{"pmid": "31793711", "cells": ["CAL27", "HN6"]}
+{"pmid": "31801939", "cells": ["SQD9", "RCC4"]}
+{"pmid": "31802942", "cells": ["HSC4", "CAL27"]}
+{"pmid": "31817870", "cells": ["UTSCC15"]}
+{"pmid": "31819178", "cells": ["SCC15", "FADU", "V9302"]}
+{"pmid": "31827393", "cells": ["SCC9", "TSCCA", "TCA8113", "CAL27"]}
+{"pmid": "31827722", "cells": ["SJG6", "SISERPINE1"]}
+{"pmid": "31832020", "cells": ["TCA8113", "SCC25"]}
+{"pmid": "31837057", "cells": ["TU686", "LSC1"]}
+{"pmid": "31837606", "cells": []}
+{"pmid": "31848446", "cells": ["CAL27", "FADU"]}
+{"pmid": "31849534", "cells": ["SCC4", "TCA8113"]}
+{"pmid": "31858276", "cells": []}
+{"pmid": "31638999", "cells": []}
+{"pmid": "31640284", "cells": ["SQ20B", "UDSCC1"]}
+{"pmid": "31654522", "cells": []}
+{"pmid": "31675998", "cells": ["H157", "3X105"]}
+{"pmid": "31686842", "cells": ["SCC25", "SCC090"]}
+{"pmid": "31695410", "cells": ["CAL27", "TCA8113"]}
+{"pmid": "31705151", "cells": []}
+{"pmid": "31717573", "cells": ["VU147T", "VU040T", "VU040"]}
+{"pmid": "31725046", "cells": ["TU686", "TU212"]}
+{"pmid": "31737114", "cells": ["SCC25", "CAL27"]}
+{"pmid": "31744202", "cells": ["CA922", "CAL27"]}
+{"pmid": "31750253", "cells": ["OECM1"]}
+{"pmid": "31766723", "cells": ["FADU", "SCC25", "DETROIT562"]}
+{"pmid": "31768101", "cells": ["16B", "74B", "UTSCC16A", "UTSCC74A", "74A", "UTSCC16B"]}
+{"pmid": "31771238", "cells": ["TW26", "S2"]}
+{"pmid": "31555130", "cells": ["TCA8113", "CAL27", "293T"]}
+{"pmid": "31570699", "cells": ["FADUCR"]}
+{"pmid": "31572681", "cells": []}
+{"pmid": "31582727", "cells": ["TCA8113"]}
+{"pmid": "31595151", "cells": ["CAL27", "TCA8113"]}
+{"pmid": "31598162", "cells": ["HSC3", "HSC3KO1"]}
+{"pmid": "31598163", "cells": ["HSC3"]}
+{"pmid": "31600013", "cells": ["UMSCC47", "FADU", "CU110"]}
+{"pmid": "31602231", "cells": ["SCC9", "CAL27"]}
+{"pmid": "31611987", "cells": []}
+{"pmid": "31615015", "cells": []}
+{"pmid": "31624299", "cells": ["SCC9", "TW26", "TW26T18", "SCC9T9"]}
+{"pmid": "31627329", "cells": ["SCC90", "CAL27"]}
+{"pmid": "31635163", "cells": []}
+{"pmid": "31638186", "cells": ["HN6", "SCC4", "EV"]}
+{"pmid": "35116978", "cells": ["TU686", "610B"]}
+{"pmid": "35527962", "cells": []}
+{"pmid": "31417179", "cells": ["MOE", "E6E7CXCL14", "MOEE6E7CXCL14"]}
+{"pmid": "31417185", "cells": []}
+{"pmid": "31417317", "cells": ["SKHEP1", "HEP3B"]}
+{"pmid": "31417644", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "31427478", "cells": ["AMCHN8", "TU177"]}
+{"pmid": "31427592", "cells": ["H103", "BICR16"]}
+{"pmid": "31439759", "cells": ["TSCCA"]}
+{"pmid": "31462893", "cells": ["HN30", "HN4"]}
+{"pmid": "31485648", "cells": ["CAL27", "SCC9"]}
+{"pmid": "31491872", "cells": []}
+{"pmid": "31496720", "cells": []}
+{"pmid": "31496918", "cells": []}
+{"pmid": "31521610", "cells": ["A3886", "ACOSC16", "ACOSC4"]}
+{"pmid": "31528218", "cells": ["FADU", "SCC4"]}
+{"pmid": "35116920", "cells": ["TCA8113", "CAL27", "HB96"]}
+{"pmid": "31333790", "cells": ["CA922", "SAS"]}
+{"pmid": "31335317", "cells": ["SCC4", "SCC9", "SCC25", "CAL27"]}
+{"pmid": "31346357", "cells": []}
+{"pmid": "31348766", "cells": ["AMCHN8"]}
+{"pmid": "31350432", "cells": []}
+{"pmid": "31357956", "cells": ["SACC83", "SACCLM", "SACC"]}
+{"pmid": "31360193", "cells": ["SCC4"]}
+{"pmid": "31368152", "cells": ["CAL27", "TCA8113"]}
+{"pmid": "31376209", "cells": []}
+{"pmid": "31383943", "cells": []}
+{"pmid": "31387297", "cells": ["TW26", "SAS"]}
+{"pmid": "31393061", "cells": ["CAL27", "FADU"]}
+{"pmid": "31401948", "cells": []}
+{"pmid": "31409573", "cells": ["SCC15", "SCC9"]}
+{"pmid": "31412811", "cells": ["HACAT", "UMSCC14A"]}
+{"pmid": "31413594", "cells": ["DETROIT562", "FADU", "HEK293T", "PGL3"]}
+{"pmid": "31413738", "cells": []}
+{"pmid": "35591837", "cells": ["HSC2", "CAL27"]}
+{"pmid": "31235758", "cells": []}
+{"pmid": "31236144", "cells": ["HELAT"]}
+{"pmid": "31252679", "cells": []}
+{"pmid": "31253192", "cells": ["TW26", "OECM1", "S2"]}
+{"pmid": "31258760", "cells": ["HSC3", "SCC15", "HELA"]}
+{"pmid": "31258780", "cells": ["293T", "HN30", "HN4"]}
+{"pmid": "31275988", "cells": ["CAL27", "TSCCA", "TSCCACDDP", "CAL27CDDP", "CDDP", "293T"]}
+{"pmid": "31289540", "cells": []}
+{"pmid": "31297902", "cells": ["TU686"]}
+{"pmid": "31308744", "cells": []}
+{"pmid": "31315644", "cells": ["HN4", "CAL27"]}
+{"pmid": "31321084", "cells": ["FADU", "HACAT", "SCC35"]}
+{"pmid": "31325403", "cells": ["AT84", "CA922", "OC3", "CAL27", "TW26"]}
+{"pmid": "35521355", "cells": ["SCC4", "CAL27"]}
+{"pmid": "31134149", "cells": ["PANC1", "PC9", "HELA", "MCF7", "HOS"]}
+{"pmid": "31138758", "cells": ["SCC9"]}
+{"pmid": "31139925", "cells": []}
+{"pmid": "31173211", "cells": []}
+{"pmid": "31181806", "cells": ["BHY"]}
+{"pmid": "31182927", "cells": ["SASM5"]}
+{"pmid": "31186763", "cells": ["SCC25", "SCC090"]}
+{"pmid": "31190874", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "31196027", "cells": ["SW480", "DLD1"]}
+{"pmid": "31196171", "cells": ["AMCHN8", "TU177", "TU686"]}
+{"pmid": "31198634", "cells": []}
+{"pmid": "31205553", "cells": ["PCI37B", "PCI37A"]}
+{"pmid": "31209198", "cells": ["VUSCC120", "UMSCC22A"]}
+{"pmid": "31213575", "cells": ["SCC25"]}
+{"pmid": "31217904", "cells": ["HEK293T", "AW8507", "SHYY1"]}
+{"pmid": "31218122", "cells": ["FADU", "NP69"]}
+{"pmid": "31222857", "cells": ["HEP2"]}
+{"pmid": "31225926", "cells": []}
+{"pmid": "31234944", "cells": []}
+{"pmid": "30978209", "cells": ["SCC25"]}
+{"pmid": "30987615", "cells": ["JHU029", "CAL27"]}
+{"pmid": "30995931", "cells": ["SCC25", "CAL27", "BALBC"]}
+{"pmid": "31023264", "cells": ["CAL27", "SCC9"]}
+{"pmid": "31025540", "cells": []}
+{"pmid": "31037138", "cells": ["CAL27", "FADU"]}
+{"pmid": "31043585", "cells": ["CAL27", "SCC25"]}
+{"pmid": "31059001", "cells": ["HSC2", "SCC4"]}
+{"pmid": "31059073", "cells": ["HSC3"]}
+{"pmid": "31086173", "cells": ["PXSS1C"]}
+{"pmid": "31089983", "cells": ["CAL27", "FADU"]}
+{"pmid": "31100640", "cells": ["FADU", "SAS", "OECM1"]}
+{"pmid": "31109222", "cells": []}
+{"pmid": "31118072", "cells": ["CAL27", "UMSCC74B", "CAL27CP", "SCC25CP"]}
+{"pmid": "31118804", "cells": []}
+{"pmid": "31122311", "cells": ["FADU", "CAL27", "OSC19", "PLVX", "FADUAND"]}
+{"pmid": "31131045", "cells": ["NP460HTERT", "HK1", "C6661"]}
+{"pmid": "30893904", "cells": []}
+{"pmid": "30896785", "cells": ["SACC83", "SACCLM", "BLK"]}
+{"pmid": "30896882", "cells": ["SUNE1", "COTL"]}
+{"pmid": "30922366", "cells": ["UM1", "UMSCC6", "UMSCC5", "UM2", "USCC5"]}
+{"pmid": "30936621", "cells": ["HSC3"]}
+{"pmid": "30942437", "cells": ["CAL27", "HN12"]}
+{"pmid": "30945383", "cells": ["MDAMB231", "HN12", "MCF7", "SCC9"]}
+{"pmid": "30949579", "cells": []}
+{"pmid": "30950191", "cells": ["FADU", "CAL27"]}
+{"pmid": "30970087", "cells": ["SCC9"]}
+{"pmid": "30973209", "cells": ["HOK", "293T"]}
+{"pmid": "30733838", "cells": ["AMCHN8", "FDLSC1", "FDLSC1SH1", "SH1"]}
+{"pmid": "30765872", "cells": []}
+{"pmid": "30766610", "cells": ["TE9", "EC9706"]}
+{"pmid": "30788081", "cells": ["SCC2095"]}
+{"pmid": "30824767", "cells": []}
+{"pmid": "30842898", "cells": ["HSC4"]}
+{"pmid": "30843645", "cells": ["CAL27"]}
+{"pmid": "30857539", "cells": ["SCC25", "CAL27", "HN30", "DETROIT562", "HN6"]}
+{"pmid": "30857544", "cells": ["SCC9", "CAL27"]}
+{"pmid": "30863103", "cells": ["SCC9", "TCA8113"]}
+{"pmid": "30863149", "cells": []}
+{"pmid": "30864729", "cells": ["FADU", "CAL27"]}
+{"pmid": "30867767", "cells": ["SCC15", "CAL27"]}
+{"pmid": "30873211", "cells": ["SCC4"]}
+{"pmid": "30655831", "cells": ["TCA8113", "58F"]}
+{"pmid": "30655853", "cells": ["SCC15", "SCC4"]}
+{"pmid": "30662534", "cells": []}
+{"pmid": "30664160", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "30674868", "cells": ["SCC15", "CAL27"]}
+{"pmid": "30675271", "cells": ["CA922"]}
+{"pmid": "30677230", "cells": ["SCC15", "SCC25", "HOK"]}
+{"pmid": "30678382", "cells": []}
+{"pmid": "30680715", "cells": ["CAL27", "SCC15"]}
+{"pmid": "30687101", "cells": ["WSUHN6", "CNE2Z"]}
+{"pmid": "30693510", "cells": ["SCC25", "SCC15"]}
+{"pmid": "30705593", "cells": []}
+{"pmid": "30720059", "cells": ["SCC4", "TCA8113"]}
+{"pmid": "30720068", "cells": ["SCC9", "CAL27", "LV"]}
+{"pmid": "30728908", "cells": []}
+{"pmid": "30519045", "cells": ["TCA8113", "TSCCA", "OTSCC"]}
+{"pmid": "30525010", "cells": []}
+{"pmid": "30535476", "cells": ["PCI13"]}
+{"pmid": "30537218", "cells": []}
+{"pmid": "30545161", "cells": []}
+{"pmid": "30546830", "cells": []}
+{"pmid": "30564297", "cells": ["HSC3"]}
+{"pmid": "30569117", "cells": ["SACC83"]}
+{"pmid": "30573978", "cells": ["CAL27", "HEK293T", "SCC15", "HSC4"]}
+{"pmid": "30597261", "cells": ["HN12"]}
+{"pmid": "30637589", "cells": ["A549"]}
+{"pmid": "30642385", "cells": ["CAL27", "HN4", "293T"]}
+{"pmid": "30341788", "cells": ["HN13"]}
+{"pmid": "30352996", "cells": ["SCC4"]}
+{"pmid": "30376862", "cells": ["FADU", "YD10B"]}
+{"pmid": "30394668", "cells": ["TSCCA", "SCC15"]}
+{"pmid": "30405794", "cells": []}
+{"pmid": "30413788", "cells": []}
+{"pmid": "30414263", "cells": ["FADU", "FADUP", "FADUR", "DETROIT562R", "DETROIT562P", "MCF7"]}
+{"pmid": "30419840", "cells": ["686LN", "UMSCC1", "CONC9"]}
+{"pmid": "30449075", "cells": ["HSC3"]}
+{"pmid": "30459528", "cells": ["CAL27", "FADU", "HN6"]}
+{"pmid": "30469511", "cells": ["FADU"]}
+{"pmid": "30477228", "cells": ["TW26", "OC3", "OC3I5"]}
+{"pmid": "30483394", "cells": ["SCC4", "CAL27"]}
+{"pmid": "30513596", "cells": ["MEERL"]}
+{"pmid": "30513726", "cells": []}
+{"pmid": "30212479", "cells": []}
+{"pmid": "30233210", "cells": []}
+{"pmid": "30233683", "cells": ["SCC23", "SCC1"]}
+{"pmid": "30246484", "cells": ["YD10B", "YD10BDKK3", "YD10BMOCK"]}
+{"pmid": "30261040", "cells": ["KYSE30", "HCT8", "HEK293"]}
+{"pmid": "30272273", "cells": ["SCC9"]}
+{"pmid": "30280186", "cells": ["SCC9"]}
+{"pmid": "30293817", "cells": ["293T"]}
+{"pmid": "30293994", "cells": ["HELA", "CAL27", "UMSCC23"]}
+{"pmid": "30297705", "cells": []}
+{"pmid": "30303514", "cells": ["HN26"]}
+{"pmid": "30310293", "cells": ["SCC9"]}
+{"pmid": "30310504", "cells": ["TCA8113", "CAL27", "HN30"]}
+{"pmid": "30320346", "cells": ["PEZM98", "SCC9", "CAL27", "PEZ"]}
+{"pmid": "30333956", "cells": ["SCC090", "FADU"]}
+{"pmid": "30341010", "cells": ["HEP2", "TU177", "HEK293T"]}
+{"pmid": "30100732", "cells": ["FADU"]}
+{"pmid": "30105309", "cells": ["HSC2"]}
+{"pmid": "30108442", "cells": ["SSC4"]}
+{"pmid": "30115848", "cells": []}
+{"pmid": "30127902", "cells": []}
+{"pmid": "30131570", "cells": ["HN3"]}
+{"pmid": "30140387", "cells": ["KOSCC33A", "HOC719NE", "HOC313"]}
+{"pmid": "30142876", "cells": []}
+{"pmid": "30143634", "cells": []}
+{"pmid": "30143678", "cells": ["SCC4"]}
+{"pmid": "30159048", "cells": ["OC3IV2", "C9", "OC3", "C9IV2"]}
+{"pmid": "30197522", "cells": ["CAL27"]}
+{"pmid": "30205554", "cells": []}
+{"pmid": "30206227", "cells": ["SACCLM", "SACC83"]}
+{"pmid": "30209067", "cells": []}
+{"pmid": "29970910", "cells": ["SCC9", "CAL27RES", "CAL27", "SCC9RES", "293T", "HEK293T", "PLKO1"]}
+{"pmid": "29980182", "cells": []}
+{"pmid": "29981499", "cells": ["FADU", "OECM1", "BALBC", "HEK293T"]}
+{"pmid": "29991674", "cells": ["A549"]}
+{"pmid": "29996471", "cells": ["SHNGAL"]}
+{"pmid": "30001742", "cells": ["OECM1", "HSC3"]}
+{"pmid": "30008922", "cells": ["CAL27", "TCA8113"]}
+{"pmid": "30008925", "cells": []}
+{"pmid": "30041677", "cells": ["SCC9", "CAL27", "PRNATU61"]}
+{"pmid": "30057890", "cells": []}
+{"pmid": "30068697", "cells": ["FADU", "TCA8113"]}
+{"pmid": "30068946", "cells": ["H157", "H413", "BICR10"]}
+{"pmid": "30069008", "cells": ["MOT", "HSC3", "KON", "CA922"]}
+{"pmid": "30081852", "cells": []}
+{"pmid": "29861773", "cells": []}
+{"pmid": "29861866", "cells": []}
+{"pmid": "29862279", "cells": ["DETROIT562", "FADU"]}
+{"pmid": "29872149", "cells": ["HACAT", "HSC3", "SCC9"]}
+{"pmid": "29900037", "cells": ["MOC1"]}
+{"pmid": "29901121", "cells": ["U2OS", "SAOS2"]}
+{"pmid": "29925431", "cells": []}
+{"pmid": "29930379", "cells": ["OECM1", "FADU", "SAS"]}
+{"pmid": "29958137", "cells": []}
+{"pmid": "29959873", "cells": ["HN30", "H357", "HN5", "HEK293T"]}
+{"pmid": "29963225", "cells": []}
+{"pmid": "29970878", "cells": ["CAL27", "SCC9", "293T", "PC3", "SHYY11"]}
+{"pmid": "29703234", "cells": []}
+{"pmid": "29716544", "cells": ["CAL27", "WSUHN6"]}
+{"pmid": "29720147", "cells": ["SCC25", "CAL27"]}
+{"pmid": "29725422", "cells": ["CAL27", "FADU"]}
+{"pmid": "29725496", "cells": []}
+{"pmid": "29741610", "cells": ["SCC1", "SCC23"]}
+{"pmid": "29752448", "cells": ["CAL27", "HSC2"]}
+{"pmid": "29760380", "cells": ["UMSCC103"]}
+{"pmid": "29761910", "cells": ["CAL27"]}
+{"pmid": "29765534", "cells": []}
+{"pmid": "29770536", "cells": ["TSCC1", "CAL27"]}
+{"pmid": "29789538", "cells": ["CAL27", "HN4", "LEUK1"]}
+{"pmid": "29794221", "cells": []}
+{"pmid": "29856687", "cells": []}
+{"pmid": "29464051", "cells": []}
+{"pmid": "29470550", "cells": ["HNO97", "HNO210", "HNO124"]}
+{"pmid": "29506489", "cells": ["CAL33", "SHCONT"]}
+{"pmid": "29507664", "cells": ["CA922", "SAS"]}
+{"pmid": "29541184", "cells": ["SCC15"]}
+{"pmid": "29545930", "cells": ["SAS", "HACAT", "HSC3"]}
+{"pmid": "29552201", "cells": ["HN12"]}
+{"pmid": "29556360", "cells": ["CAL27", "FADU", "A254", "H1299"]}
+{"pmid": "29580248", "cells": ["TCA8113", "TSCCA"]}
+{"pmid": "29590186", "cells": []}
+{"pmid": "29601126", "cells": ["HSC3"]}
+{"pmid": "29654294", "cells": ["H103", "FADU", "CTRL", "D10"]}
+{"pmid": "29663369", "cells": []}
+{"pmid": "29665790", "cells": ["SACC"]}
+{"pmid": "29667751", "cells": ["FADU", "CAL27"]}
+{"pmid": "29675597", "cells": []}
+{"pmid": "29681859", "cells": []}
+{"pmid": "29348457", "cells": ["HEP3", "HT1080", "PC3", "293LT3", "HEK293"]}
+{"pmid": "29348462", "cells": ["UMSCC10A"]}
+{"pmid": "29352505", "cells": ["HN8", "HN12"]}
+{"pmid": "29353885", "cells": ["H3118MEC", "H3118", "HPA1", "H292", "HEK293T"]}
+{"pmid": "29363886", "cells": []}
+{"pmid": "29371933", "cells": []}
+{"pmid": "29375714", "cells": []}
+{"pmid": "29389548", "cells": []}
+{"pmid": "29416644", "cells": ["CAL27", "LV5"]}
+{"pmid": "29416738", "cells": ["UMSCC14", "UMSCC1"]}
+{"pmid": "29424489", "cells": ["SACCLM", "SACC83"]}
+{"pmid": "29441695", "cells": ["RKO"]}
+{"pmid": "29456786", "cells": ["HN3CISR"]}
+{"pmid": "29456845", "cells": ["HSC2"]}
+{"pmid": "29462183", "cells": []}
+{"pmid": "29463797", "cells": ["SCC61", "HN5", "SHRNAPERK", "HEK293"]}
+{"pmid": "29464035", "cells": []}
+{"pmid": "35540349", "cells": ["CAL27", "HEK293", "FADU", "293"]}
+{"pmid": "29245982", "cells": ["UMSCC22B", "HDMEC", "HEK293T"]}
+{"pmid": "29246288", "cells": ["SCC15", "SCC4", "VIVO"]}
+{"pmid": "29250172", "cells": ["TCA8113"]}
+{"pmid": "29269868", "cells": ["UMSCC1", "STAR", "CA922", "PCI13", "DETROIT562", "TR146"]}
+{"pmid": "29284199", "cells": []}
+{"pmid": "29286141", "cells": ["CAL27", "SCC9"]}
+{"pmid": "29286228", "cells": []}
+{"pmid": "29290284", "cells": []}
+{"pmid": "29291159", "cells": []}
+{"pmid": "29310682", "cells": ["CAL27", "SCC9"]}
+{"pmid": "29316373", "cells": ["SCC9", "SCC09"]}
+{"pmid": "29322012", "cells": []}
+{"pmid": "29328386", "cells": []}
+{"pmid": "29333045", "cells": []}
+{"pmid": "29340090", "cells": ["UM1"]}
+{"pmid": "29343957", "cells": ["KBV"]}
+{"pmid": "29149180", "cells": []}
+{"pmid": "29156735", "cells": ["SCC15", "HTERT"]}
+{"pmid": "29159146", "cells": []}
+{"pmid": "29163772", "cells": ["1889C", "HACAT", "PTECS", "AB"]}
+{"pmid": "29163780", "cells": ["UMSCC47"]}
+{"pmid": "29164763", "cells": ["SAS", "SCC9", "CHU2"]}
+{"pmid": "29176691", "cells": ["SKOV3", "OSCC3", "SCC4", "HSC3", "A549"]}
+{"pmid": "29190834", "cells": ["SASL1", "HLEC"]}
+{"pmid": "29193723", "cells": ["CAL27"]}
+{"pmid": "29200967", "cells": ["PTC209"]}
+{"pmid": "29207019", "cells": ["UM1"]}
+{"pmid": "29207645", "cells": []}
+{"pmid": "29212184", "cells": []}
+{"pmid": "29212506", "cells": []}
+{"pmid": "29218012", "cells": ["SCC15"]}
+{"pmid": "29228663", "cells": ["VUPRESCCM3", "VUSCC120", "SW1573", "VU"]}
+{"pmid": "29228709", "cells": []}
+{"pmid": "29088714", "cells": ["HSC3"]}
+{"pmid": "29088845", "cells": ["DOK"]}
+{"pmid": "29096401", "cells": ["SNU1041", "FADU"]}
+{"pmid": "29109723", "cells": []}
+{"pmid": "29113353", "cells": []}
+{"pmid": "29115582", "cells": ["SAS"]}
+{"pmid": "29115586", "cells": ["FADU", "HSC4"]}
+{"pmid": "29115879", "cells": []}
+{"pmid": "29125238", "cells": ["TSCCA", "TCA8113", "293T", "CDDP"]}
+{"pmid": "29133850", "cells": ["SCC15", "SCC9", "TCA8113", "CAL27", "293T"]}
+{"pmid": "29137391", "cells": ["CAL27"]}
+{"pmid": "29142391", "cells": []}
+{"pmid": "28922779", "cells": ["5PT"]}
+{"pmid": "28928824", "cells": []}
+{"pmid": "28939847", "cells": []}
+{"pmid": "28947954", "cells": ["AW8507", "SCC029B", "H23"]}
+{"pmid": "28959364", "cells": ["CAL27", "SCC15"]}
+{"pmid": "28978113", "cells": ["UM2", "UM1", "SCC9", "CAL27"]}
+{"pmid": "28978144", "cells": []}
+{"pmid": "28992110", "cells": []}
+{"pmid": "29033852", "cells": []}
+{"pmid": "29039489", "cells": ["SACC83", "PEX2"]}
+{"pmid": "29048671", "cells": []}
+{"pmid": "29050290", "cells": []}
+{"pmid": "29050317", "cells": ["SCC9"]}
+{"pmid": "29069723", "cells": []}
+{"pmid": "28828595", "cells": []}
+{"pmid": "28831179", "cells": []}
+{"pmid": "28839168", "cells": []}
+{"pmid": "28848994", "cells": ["FADU"]}
+{"pmid": "28849149", "cells": ["DETROIT562", "FADU"]}
+{"pmid": "28849182", "cells": []}
+{"pmid": "28849187", "cells": ["UM1", "CAL27", "PGL", "UM1CIS"]}
+{"pmid": "28859669", "cells": ["A549DDP", "A549", "293T"]}
+{"pmid": "28873083", "cells": []}
+{"pmid": "28880263", "cells": ["CAL27", "HSC3", "HSC4"]}
+{"pmid": "28881600", "cells": []}
+{"pmid": "28881606", "cells": ["SCC9"]}
+{"pmid": "28893350", "cells": ["SCC25", "SCC15"]}
+{"pmid": "28903378", "cells": ["FADU", "HEK293T"]}
+{"pmid": "28637493", "cells": ["WSUHN6", "CAL27"]}
+{"pmid": "28638268", "cells": []}
+{"pmid": "28662643", "cells": ["SCC9", "SCC25"]}
+{"pmid": "28677788", "cells": ["SCC4", "SCC9"]}
+{"pmid": "28717222", "cells": ["SCC2095"]}
+{"pmid": "28740192", "cells": ["HSC3", "USHN3"]}
+{"pmid": "28743857", "cells": []}
+{"pmid": "28759046", "cells": ["OC3IV2", "C9SHROS1"]}
+{"pmid": "28769911", "cells": ["DF1", "HELA", "HEK293T", "PRK5"]}
+{"pmid": "28791411", "cells": ["TU177"]}
+{"pmid": "28806703", "cells": ["AMCHN4"]}
+{"pmid": "28806997", "cells": ["HN6", "HN30", "SCC25", "HN13", "HN4", "293T", "WTP53"]}
+{"pmid": "28811537", "cells": ["HSC3"]}
+{"pmid": "28430665", "cells": []}
+{"pmid": "28435150", "cells": ["SCC9"]}
+{"pmid": "28445541", "cells": []}
+{"pmid": "28470144", "cells": ["PC3"]}
+{"pmid": "28489584", "cells": ["MDAMB231"]}
+{"pmid": "28550687", "cells": []}
+{"pmid": "28582730", "cells": ["HN4CISR"]}
+{"pmid": "28588694", "cells": ["CAL27"]}
+{"pmid": "28589081", "cells": []}
+{"pmid": "28606997", "cells": ["UMSCC22A", "UMSCC47", "UMSCC1A", "UPISCC90"]}
+{"pmid": "28612520", "cells": ["HSC3"]}
+{"pmid": "28612710", "cells": []}
+{"pmid": "28627030", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "28223824", "cells": ["TCA8113"]}
+{"pmid": "28225793", "cells": ["AW13516"]}
+{"pmid": "28230172", "cells": ["SHMOCK", "HO1N1", "CA922"]}
+{"pmid": "28251343", "cells": ["UPCISCC72", "UDSCC2"]}
+{"pmid": "28276309", "cells": []}
+{"pmid": "28281960", "cells": ["SCC25"]}
+{"pmid": "28327651", "cells": []}
+{"pmid": "28355175", "cells": []}
+{"pmid": "28367064", "cells": ["HSC4", "HSC4RR"]}
+{"pmid": "28368401", "cells": ["CAL27", "HN4", "293T"]}
+{"pmid": "28369091", "cells": ["CAL27", "SCC25"]}
+{"pmid": "28401653", "cells": []}
+{"pmid": "28406456", "cells": []}
+{"pmid": "28418119", "cells": []}
+{"pmid": "28422711", "cells": []}
+{"pmid": "28423495", "cells": []}
+{"pmid": "28423539", "cells": ["SCC9", "SCC15", "PEZLV201"]}
+{"pmid": "28423619", "cells": ["H1299", "A549", "SPCA1", "H1975"]}
+{"pmid": "28099936", "cells": ["HSC3", "TW206", "HEK293T"]}
+{"pmid": "28101176", "cells": []}
+{"pmid": "28101204", "cells": ["HSC6", "CAL27", "293T"]}
+{"pmid": "28107185", "cells": ["OC2"]}
+{"pmid": "28108672", "cells": ["TCA8113"]}
+{"pmid": "28109089", "cells": ["KB"]}
+{"pmid": "28118606", "cells": ["SCC25"]}
+{"pmid": "28134774", "cells": ["CA922"]}
+{"pmid": "28143445", "cells": ["CAL27", "FADU", "HN5"]}
+{"pmid": "28146434", "cells": ["DOK", "CAL27"]}
+{"pmid": "28174335", "cells": ["TCA8113", "OECM1"]}
+{"pmid": "28176846", "cells": []}
+{"pmid": "28182008", "cells": ["AMCHN4"]}
+{"pmid": "28203317", "cells": []}
+{"pmid": "28208216", "cells": []}
+{"pmid": "27926482", "cells": ["UM2", "UM1", "CAL27", "SCC9", "S2", "231BR"]}
+{"pmid": "27926533", "cells": []}
+{"pmid": "27930712", "cells": []}
+{"pmid": "27933111", "cells": []}
+{"pmid": "27941840", "cells": ["FADU", "CAL27", "MSK921"]}
+{"pmid": "27941877", "cells": ["11A", "74B"]}
+{"pmid": "27982046", "cells": ["MEFS", "U2OS"]}
+{"pmid": "27994496", "cells": ["FADU", "HEP2"]}
+{"pmid": "27999209", "cells": []}
+{"pmid": "28008146", "cells": ["CAL27"]}
+{"pmid": "28008929", "cells": ["SCC9"]}
+{"pmid": "28012440", "cells": ["HN9CISR", "HN9", "HN3CISR"]}
+{"pmid": "28030842", "cells": ["CA922", "SHRUNX3", "SHCTRL", "YD10B"]}
+{"pmid": "28030848", "cells": ["SCC23", "SCC1"]}
+{"pmid": "28061878", "cells": []}
+{"pmid": "28085115", "cells": ["CAL27"]}
+{"pmid": "28099149", "cells": ["SCC38", "SCC2"]}
+{"pmid": "27177223", "cells": []}
+{"pmid": "27666723", "cells": []}
+{"pmid": "27693639", "cells": ["SJG33", "SJG17"]}
+{"pmid": "27779690", "cells": []}
+{"pmid": "27780223", "cells": ["VUSCC1729", "VUSCC172927"]}
+{"pmid": "27783992", "cells": ["SACC83"]}
+{"pmid": "27791989", "cells": ["CNE1", "SQ20B"]}
+{"pmid": "27793047", "cells": []}
+{"pmid": "27796319", "cells": ["CAL27"]}
+{"pmid": "27797381", "cells": ["SHANGPTL4", "TU183"]}
+{"pmid": "27808105", "cells": ["CAL27", "U2OS", "293"]}
+{"pmid": "27811365", "cells": ["UM1"]}
+{"pmid": "27845370", "cells": ["SHLUC"]}
+{"pmid": "27863406", "cells": ["AMCHN8", "FADU", "CAL27", "TCA8113", "CAL27STC2", "293T", "STC2I"]}
+{"pmid": "27891323", "cells": []}
+{"pmid": "27901488", "cells": ["HN13"]}
+{"pmid": "27589737", "cells": ["OECM1"]}
+{"pmid": "27590070", "cells": []}
+{"pmid": "27602964", "cells": ["SCC15"]}
+{"pmid": "27606879", "cells": ["UMSCC74A", "UMSCC74B", "74B", "UM74B"]}
+{"pmid": "27632526", "cells": ["OECM1", "CA922"]}
+{"pmid": "27648084", "cells": []}
+{"pmid": "27658240", "cells": []}
+{"pmid": "27666346", "cells": ["CAL27"]}
+{"pmid": "27683113", "cells": ["MOC2", "MOC2T"]}
+{"pmid": "27690219", "cells": []}
+{"pmid": "27709798", "cells": ["SCC25"]}
+{"pmid": "27716204", "cells": []}
+{"pmid": "27722045", "cells": []}
+{"pmid": "27738310", "cells": ["FIBROBLASTS", "UMSCC1", "MRC5", "NCIH1975"]}
+{"pmid": "27738315", "cells": ["CAL27", "SCC4"]}
+{"pmid": "27454079", "cells": ["HK", "HNSCC136", "CASKI"]}
+{"pmid": "27458096", "cells": ["OSC20", "HSC3"]}
+{"pmid": "27471569", "cells": ["UM1"]}
+{"pmid": "27473117", "cells": ["SCC9", "SCC25"]}
+{"pmid": "27474168", "cells": ["CAL27"]}
+{"pmid": "27492854", "cells": ["TCA8113"]}
+{"pmid": "27498883", "cells": ["PANC1", "SU8686", "PSUPER"]}
+{"pmid": "27510325", "cells": []}
+{"pmid": "27510965", "cells": []}
+{"pmid": "27512993", "cells": ["CA922", "293T"]}
+{"pmid": "27557518", "cells": []}
+{"pmid": "27560546", "cells": ["SCC15", "CAL27"]}
+{"pmid": "27586393", "cells": ["CAL27", "SCC25"]}
+{"pmid": "27588466", "cells": ["FADU3R"]}
+{"pmid": "27281619", "cells": []}
+{"pmid": "27285764", "cells": ["HN13", "S2", "YD10B", "UDSCC2", "293T"]}
+{"pmid": "27285985", "cells": []}
+{"pmid": "27304668", "cells": []}
+{"pmid": "27313793", "cells": ["CAL27", "TCA8113"]}
+{"pmid": "27329590", "cells": ["CAL33", "CAL27"]}
+{"pmid": "27367272", "cells": ["OECM1", "YD15", "DOK", "HSC3"]}
+{"pmid": "27385468", "cells": ["H1299", "A253"]}
+{"pmid": "27399917", "cells": ["YCUH891"]}
+{"pmid": "27411387", "cells": ["SNU1076", "SNU1041"]}
+{"pmid": "28881717", "cells": ["SIHA", "CASKI"]}
+{"pmid": "27036044", "cells": ["DETROIT562"]}
+{"pmid": "27076852", "cells": ["HSC3", "KOSC2"]}
+{"pmid": "27079271", "cells": ["SCC9", "PGL361K", "32K"]}
+{"pmid": "27081701", "cells": ["HN", "DETROIT562"]}
+{"pmid": "27085492", "cells": []}
+{"pmid": "27117272", "cells": []}
+{"pmid": "27120805", "cells": []}
+{"pmid": "27123447", "cells": []}
+{"pmid": "27127883", "cells": []}
+{"pmid": "27143919", "cells": ["SCC15"]}
+{"pmid": "27143925", "cells": []}
+{"pmid": "27144339", "cells": ["SCC25", "FADU"]}
+{"pmid": "27174914", "cells": ["686LN"]}
+{"pmid": "27227488", "cells": ["SCC25", "SCC9"]}
+{"pmid": "27237319", "cells": []}
+{"pmid": "27259510", "cells": ["MBSA1", "COFSA"]}
+{"pmid": "27281611", "cells": []}
+{"pmid": "26882569", "cells": []}
+{"pmid": "26883054", "cells": ["SCC15"]}
+{"pmid": "26883112", "cells": ["KB", "TR146"]}
+{"pmid": "26892607", "cells": ["CAL27"]}
+{"pmid": "26895469", "cells": ["CAL27", "UMSCC25", "O28", "SCC25"]}
+{"pmid": "26908444", "cells": ["HN13", "SCC25", "HN4"]}
+{"pmid": "26909611", "cells": []}
+{"pmid": "26919103", "cells": ["HSC6"]}
+{"pmid": "26919236", "cells": ["A549"]}
+{"pmid": "26933999", "cells": ["SPG"]}
+{"pmid": "26943040", "cells": ["BALBC", "SCC15"]}
+{"pmid": "26951885", "cells": []}
+{"pmid": "27009236", "cells": ["C1", "R2"]}
+{"pmid": "27012679", "cells": []}
+{"pmid": "27031247", "cells": []}
+{"pmid": "27031837", "cells": ["OC2", "CAL27"]}
+{"pmid": "26693182", "cells": ["SCC66", "UM10B", "UM6", "SCC105", "HPV16", "UM6HPV16"]}
+{"pmid": "26703631", "cells": []}
+{"pmid": "26716456", "cells": ["UMSCC10A"]}
+{"pmid": "26717040", "cells": ["CNE1", "LV"]}
+{"pmid": "26751478", "cells": []}
+{"pmid": "26755661", "cells": ["HN4", "HN6", "HN13", "CAL27", "SCC9", "SCC25", "SI", "SCRAMBLE"]}
+{"pmid": "26783410", "cells": ["CAPAN2", "CAL27"]}
+{"pmid": "26785117", "cells": []}
+{"pmid": "26799420", "cells": ["CAL127"]}
+{"pmid": "26816615", "cells": ["HN4"]}
+{"pmid": "26819410", "cells": ["UTSCC74A"]}
+{"pmid": "26826553", "cells": ["FADU", "HEP2", "PGL3"]}
+{"pmid": "26831400", "cells": ["CAL27"]}
+{"pmid": "26872375", "cells": ["HEP2"]}
+{"pmid": "26572163", "cells": ["NT8E", "NIH3T3", "OT9"]}
+{"pmid": "26573233", "cells": []}
+{"pmid": "26575422", "cells": []}
+{"pmid": "26579120", "cells": []}
+{"pmid": "26579227", "cells": []}
+{"pmid": "26586569", "cells": ["HEK293", "H460", "D121", "SAS", "C57BL6"]}
+{"pmid": "26634247", "cells": ["FADU"]}
+{"pmid": "26639757", "cells": ["SCC084", "SCC131", "HCT116"]}
+{"pmid": "26640387", "cells": ["MG63", "UMSCC1", "SAOS2"]}
+{"pmid": "26474386", "cells": ["HEK293T"]}
+{"pmid": "26487364", "cells": ["SAS"]}
+{"pmid": "26491674", "cells": []}
+{"pmid": "26497550", "cells": ["HOE", "CAL27", "SCC25"]}
+{"pmid": "26497678", "cells": ["CA922"]}
+{"pmid": "26506105", "cells": ["HEK293"]}
+{"pmid": "26506415", "cells": ["MOC1"]}
+{"pmid": "26509736", "cells": ["SIHA", "UMSCC47", "CASKI"]}
+{"pmid": "26511816", "cells": []}
+{"pmid": "26516762", "cells": []}
+{"pmid": "26517087", "cells": ["CAL27", "SCC15", "LV105"]}
+{"pmid": "26517090", "cells": ["UM2", "CAL27", "UM1", "BALBC"]}
+{"pmid": "26517526", "cells": []}
+{"pmid": "26522444", "cells": ["TSCCA", "TCA8113", "HEP2"]}
+{"pmid": "26527316", "cells": ["UMSCC47", "LEGO"]}
+{"pmid": "26549761", "cells": ["HN5", "TCA8113", "SCC25"]}
+{"pmid": "26554377", "cells": ["HSC3", "SA3"]}
+{"pmid": "26555193", "cells": ["SNU1041", "PCI50"]}
+{"pmid": "26317789", "cells": ["CGHNK6", "CGHNK2"]}
+{"pmid": "26336991", "cells": ["UMSCC1", "UMSCC47"]}
+{"pmid": "26353754", "cells": ["CALH3", "H357"]}
+{"pmid": "26356417", "cells": ["MHCC97H", "HUH7"]}
+{"pmid": "26356821", "cells": ["OECM1", "SAS"]}
+{"pmid": "26359694", "cells": ["SCC9", "UMSCC74B", "74B", "SCC9SHRNA159", "SCC9SHRNA004", "293T"]}
+{"pmid": "26361755", "cells": ["KB", "HACAT"]}
+{"pmid": "26378043", "cells": ["CAL27", "SCC25"]}
+{"pmid": "26378920", "cells": ["SHSEMA7A", "SAS", "KOSC2", "SHMOCK"]}
+{"pmid": "26425691", "cells": ["HOK", "CAL27", "HSC3"]}
+{"pmid": "26452260", "cells": []}
+{"pmid": "26460489", "cells": ["TCA8113", "KB"]}
+{"pmid": "26462152", "cells": ["DOK"]}
+{"pmid": "26472042", "cells": ["UMSCC22B", "UMSCC10B"]}
+{"pmid": "26110569", "cells": ["OC3", "OECM1"]}
+{"pmid": "26151845", "cells": ["CA922", "CAL27"]}
+{"pmid": "26177470", "cells": []}
+{"pmid": "26205068", "cells": ["SCC25"]}
+{"pmid": "26223311", "cells": []}
+{"pmid": "26228921", "cells": ["HSC3", "HSC3AND4", "AND4"]}
+{"pmid": "26252054", "cells": ["HEP2", "LV", "LVSHCON"]}
+{"pmid": "26258591", "cells": ["CNE", "293T", "HTERT3UTR"]}
+{"pmid": "26272737", "cells": []}
+{"pmid": "26299580", "cells": []}
+{"pmid": "26317418", "cells": ["LN1", "SCC9"]}
+{"pmid": "29124166", "cells": ["SHKIF14", "HO1N1", "SAS", "SHMOCK", "HON1"]}
+{"pmid": "25990317", "cells": ["ACCM", "PLENR"]}
+{"pmid": "25990935", "cells": ["FADU", "HELA", "FADUMOCK"]}
+{"pmid": "26000099", "cells": ["CISR", "CAL27", "UDSCC2"]}
+{"pmid": "26009874", "cells": ["H357", "FADU"]}
+{"pmid": "26017803", "cells": ["JURKATT", "CE81TVGH", "SCC15", "OECM1", "SCC25", "VCA1", "PA", "A11", "VCB5", "CDSB5", "CDSB5Q", "CDSB7", "U6E1", "U6", "U6E2", "CDSD5"]}
+{"pmid": "26020804", "cells": ["SCC1", "FADU"]}
+{"pmid": "26041460", "cells": ["SACCLM"]}
+{"pmid": "26075254", "cells": []}
+{"pmid": "26090866", "cells": []}
+{"pmid": "26098778", "cells": []}
+{"pmid": "25803864", "cells": ["CA922", "SAS"]}
+{"pmid": "25816356", "cells": ["SCC15", "MOCK"]}
+{"pmid": "25823819", "cells": ["TE11", "HEK293T", "LZ"]}
+{"pmid": "25860510", "cells": ["OPM", "OKF4", "D19", "B16", "NOK"]}
+{"pmid": "25860927", "cells": []}
+{"pmid": "25871396", "cells": ["CAL27", "FADU"]}
+{"pmid": "25871473", "cells": ["HN5", "UMSCC1", "FADU"]}
+{"pmid": "25880247", "cells": ["A2535"]}
+{"pmid": "25885343", "cells": ["SACCLM", "SACC83"]}
+{"pmid": "25889801", "cells": ["FADU", "SIAURORAA"]}
+{"pmid": "25890268", "cells": ["PYM", "TCA8113", "SCC25"]}
+{"pmid": "25915207", "cells": ["TCA8113", "SCC4", "OSTCC"]}
+{"pmid": "25916205", "cells": ["TCA8113", "HEP2", "U373", "SGC7901", "U87"]}
+{"pmid": "25918252", "cells": []}
+{"pmid": "25929687", "cells": ["FADU"]}
+{"pmid": "25933118", "cells": []}
+{"pmid": "25938491", "cells": ["SCC25"]}
+{"pmid": "25946135", "cells": ["UMSCC8", "UMSCC25", "293T", "NSC"]}
+{"pmid": "25650659", "cells": ["MDAMB468", "SKBR3", "CAL27", "H1299"]}
+{"pmid": "25668004", "cells": ["HSC3"]}
+{"pmid": "25686830", "cells": ["CAL27", "HEP2", "CA922", "SAS", "KB"]}
+{"pmid": "25743594", "cells": ["SCC084", "HELAH4PEGFP", "HEK293", "HCT116", "UPCI", "PSB", "CAN"]}
+{"pmid": "25762616", "cells": ["MDA686TU"]}
+{"pmid": "25767602", "cells": []}
+{"pmid": "25779928", "cells": ["HEP2"]}
+{"pmid": "25780276", "cells": []}
+{"pmid": "25785833", "cells": []}
+{"pmid": "25789051", "cells": ["OECM1"]}
+{"pmid": "25792810", "cells": []}
+{"pmid": "25798061", "cells": ["UMSCC1", "UMSCC46"]}
+{"pmid": "25799278", "cells": ["OC2"]}
+{"pmid": "25485633", "cells": []}
+{"pmid": "25485635", "cells": ["SACC83"]}
+{"pmid": "25504440", "cells": ["HEP3", "LU"]}
+{"pmid": "25539663", "cells": ["WSUHN6", "HN13", "CAL27"]}
+{"pmid": "25551195", "cells": ["SACC83", "SACCLM"]}
+{"pmid": "25552924", "cells": ["UM1", "SP", "UM2", "S2C"]}
+{"pmid": "25568334", "cells": ["KYSE450", "WHCO5", "MF1"]}
+{"pmid": "25575809", "cells": ["CAL27", "JHU028"]}
+{"pmid": "25591548", "cells": ["CRL1623"]}
+{"pmid": "25593999", "cells": ["FADU", "SCC15", "HEK293B", "HEK293"]}
+{"pmid": "25621296", "cells": ["SA3", "KOSC2", "HSC3", "CA922", "SHMOCK", "SHWWP2"]}
+{"pmid": "25625649", "cells": []}
+{"pmid": "25631445", "cells": []}
+{"pmid": "25634589", "cells": []}
+{"pmid": "25640197", "cells": ["HEK293", "CAL27", "SCC25"]}
+{"pmid": "25644496", "cells": ["HSC3", "SA3", "SHMOCK"]}
+{"pmid": "25333745", "cells": ["TCA8113"]}
+{"pmid": "25341043", "cells": []}
+{"pmid": "25355701", "cells": []}
+{"pmid": "25367630", "cells": ["A427", "A549", "HELA", "HEK293"]}
+{"pmid": "25373736", "cells": ["UMSCC11B", "UMSCC14C", "OKF4"]}
+{"pmid": "25379016", "cells": ["UMSCC46", "UMSCC22A"]}
+{"pmid": "25409302", "cells": ["SCC029B", "AW8507", "SCC040", "UPCI"]}
+{"pmid": "25435947", "cells": []}
+{"pmid": "25437003", "cells": ["HSC2", "HSC3", "HELA", "MG63", "HEK293"]}
+{"pmid": "25437438", "cells": []}
+{"pmid": "25460508", "cells": ["OML1R"]}
+{"pmid": "25471937", "cells": ["SCC58"]}
+{"pmid": "25472588", "cells": ["SCC4", "TCA8113"]}
+{"pmid": "25474084", "cells": ["UM1", "293T"]}
+{"pmid": "28962320", "cells": ["OC2"]}
+{"pmid": "25139387", "cells": ["93VU147T", "UMSCC47", "HELA"]}
+{"pmid": "25149541", "cells": ["SACC83"]}
+{"pmid": "25162226", "cells": ["SCC15"]}
+{"pmid": "25179542", "cells": ["OC2", "OCSL"]}
+{"pmid": "25182342", "cells": []}
+{"pmid": "25189527", "cells": ["TCA8113"]}
+{"pmid": "25245676", "cells": []}
+{"pmid": "25289091", "cells": ["58F", "CNE2"]}
+{"pmid": "25296162", "cells": []}
+{"pmid": "25296980", "cells": []}
+{"pmid": "25301728", "cells": ["H357"]}
+{"pmid": "25314067", "cells": ["HOC313"]}
+{"pmid": "25321191", "cells": ["SNU1041"]}
+{"pmid": "24963720", "cells": []}
+{"pmid": "24980817", "cells": ["CAL27", "HN"]}
+{"pmid": "25000169", "cells": ["SASVO3"]}
+{"pmid": "25005804", "cells": []}
+{"pmid": "25010866", "cells": ["D19", "D35", "T5", "OPL"]}
+{"pmid": "25013379", "cells": ["SCC9", "SCC13"]}
+{"pmid": "25027955", "cells": ["FADU"]}
+{"pmid": "25045345", "cells": []}
+{"pmid": "25048361", "cells": []}
+{"pmid": "25050490", "cells": []}
+{"pmid": "25060540", "cells": ["SCC9", "CAL27", "POE9NTERT", "293T"]}
+{"pmid": "25070141", "cells": ["CAL27", "HSC3", "ACC2", "SHSCRA"]}
+{"pmid": "25115815", "cells": ["SCC4", "CAL27", "SCC25", "HELA"]}
+{"pmid": "25119136", "cells": ["HN31", "HN30", "HN31C2", "HN31S19"]}
+{"pmid": "24722280", "cells": ["KB", "TCA8113"]}
+{"pmid": "24722284", "cells": ["HNE1"]}
+{"pmid": "24725344", "cells": ["UTSCC5"]}
+{"pmid": "24805866", "cells": ["FADU"]}
+{"pmid": "24823695", "cells": []}
+{"pmid": "24853424", "cells": ["CAEXPA79", "PA116", "PRL"]}
+{"pmid": "24885040", "cells": ["K562", "SQUUB"]}
+{"pmid": "24886082", "cells": []}
+{"pmid": "24886178", "cells": ["SALTO", "SALTOTUMOR"]}
+{"pmid": "24889262", "cells": ["SCC9", "TCA8113"]}
+{"pmid": "24918822", "cells": ["FADU"]}
+{"pmid": "24923902", "cells": ["M4E", "M4E15"]}
+{"pmid": "24926368", "cells": ["SAOS2", "U2OS"]}
+{"pmid": "24927258", "cells": ["SCC9"]}
+{"pmid": "24930674", "cells": ["HEK293", "KYSE170", "PQCLIN", "KYSE70"]}
+{"pmid": "24498219", "cells": ["HN6", "HN4"]}
+{"pmid": "24520272", "cells": []}
+{"pmid": "24524628", "cells": []}
+{"pmid": "24549171", "cells": []}
+{"pmid": "24555657", "cells": ["HN13", "CAL27", "HN12"]}
+{"pmid": "24569474", "cells": []}
+{"pmid": "24586454", "cells": []}
+{"pmid": "24589652", "cells": ["HT1080", "PCI6", "MCF7", "PC14"]}
+{"pmid": "24608431", "cells": ["93VU147T", "UMSCC1", "CCHMCHNSCC1"]}
+{"pmid": "24621372", "cells": []}
+{"pmid": "24625449", "cells": ["SCC4", "SCC25"]}
+{"pmid": "24626468", "cells": ["OKF6TERT1", "OKF6", "SCR"]}
+{"pmid": "24651436", "cells": ["HACAT"]}
+{"pmid": "24666435", "cells": ["UM1", "UM2"]}
+{"pmid": "24261884", "cells": ["HSC3", "HSC2"]}
+{"pmid": "24289313", "cells": ["WSUHN4", "HN30", "HN13", "HN4"]}
+{"pmid": "24309930", "cells": ["FADU", "H1299", "HEK293"]}
+{"pmid": "24336076", "cells": ["HN9"]}
+{"pmid": "24345883", "cells": ["TCA8113", "CAL27"]}
+{"pmid": "24386158", "cells": ["HSC3", "CA922"]}
+{"pmid": "24386490", "cells": ["CA922", "HSC3", "SHKIF4A", "SHMOCK"]}
+{"pmid": "24404126", "cells": []}
+{"pmid": "24427739", "cells": ["1889C", "PC3", "TE167", "HACAT"]}
+{"pmid": "24475251", "cells": ["FADU"]}
+{"pmid": "24495306", "cells": ["SCC9", "A431", "HEK293", "A431CARCINOMA"]}
+{"pmid": "24026482", "cells": []}
+{"pmid": "24046531", "cells": ["HEP2"]}
+{"pmid": "24063540", "cells": ["FADU"]}
+{"pmid": "24086340", "cells": ["CAL27"]}
+{"pmid": "24091622", "cells": ["FADU"]}
+{"pmid": "24098753", "cells": []}
+{"pmid": "24126464", "cells": []}
+{"pmid": "24147107", "cells": []}
+{"pmid": "24155661", "cells": ["LENTIC1S3", "4T1", "LENTI", "4T1C1S3", "4T1C1S31"]}
+{"pmid": "24161934", "cells": ["HEP3"]}
+{"pmid": "24168112", "cells": ["HEP2"]}
+{"pmid": "24231953", "cells": ["UMSCC1", "HET1A", "FADU"]}
+{"pmid": "24260116", "cells": ["SCC9", "MCF7", "SCC9PG", "MDA231PG", "MDA231", "MCF7SHPG"]}
+{"pmid": "23840748", "cells": ["OECM1"]}
+{"pmid": "23851499", "cells": ["3Y1"]}
+{"pmid": "23874958", "cells": ["TR146", "KB"]}
+{"pmid": "23878065", "cells": ["C6661", "NIH3T3", "S2"]}
+{"pmid": "23892603", "cells": []}
+{"pmid": "23962337", "cells": ["CAL27"]}
+{"pmid": "23963114", "cells": ["E3908", "E160"]}
+{"pmid": "23967071", "cells": []}
+{"pmid": "23967217", "cells": ["JHU011"]}
+{"pmid": "23983589", "cells": ["CAL27", "HEK293T", "LV"]}
+{"pmid": "23990942", "cells": ["PE", "CAPJ15", "BALBC"]}
+{"pmid": "23991213", "cells": ["FADU", "NOE"]}
+{"pmid": "24008736", "cells": ["SCC9", "SCC15"]}
+{"pmid": "24019973", "cells": ["TU686", "TU212"]}
+{"pmid": "23662112", "cells": []}
+{"pmid": "23667374", "cells": []}
+{"pmid": "23705783", "cells": ["TCA8113"]}
+{"pmid": "23708658", "cells": ["HEK293", "UMSCC74A", "CAL27", "TRE", "HEK293NANOG"]}
+{"pmid": "23710609", "cells": ["TCA8113"]}
+{"pmid": "23717505", "cells": ["SCC25", "WSUHN6"]}
+{"pmid": "23722127", "cells": ["CAL27", "LV", "LVSHCON", "LVSHKLF8", "SGC7091"]}
+{"pmid": "23738323", "cells": ["HN4", "HN12"]}
+{"pmid": "23799848", "cells": ["SCC9", "COS1"]}
+{"pmid": "23357878", "cells": ["HSC3", "NSC"]}
+{"pmid": "23403540", "cells": ["HSC2"]}
+{"pmid": "23404469", "cells": []}
+{"pmid": "23414419", "cells": []}
+{"pmid": "23418564", "cells": ["CA922", "SA3"]}
+{"pmid": "23455325", "cells": ["UMSCC1", "UMSCC11B"]}
+{"pmid": "23497198", "cells": ["SCC42B"]}
+{"pmid": "23511560", "cells": ["HSC3", "MOLT3"]}
+{"pmid": "23517130", "cells": ["ACCM"]}
+{"pmid": "23527004", "cells": []}
+{"pmid": "23558898", "cells": ["FADU", "SAS"]}
+{"pmid": "23615471", "cells": ["TW26"]}
+{"pmid": "23185379", "cells": ["HT29"]}
+{"pmid": "23189032", "cells": []}
+{"pmid": "23236487", "cells": []}
+{"pmid": "23251525", "cells": ["TCA", "TCA8113", "TCAPYM"]}
+{"pmid": "23324604", "cells": ["UM74B"]}
+{"pmid": "23335975", "cells": ["FADU"]}
+{"pmid": "23341773", "cells": ["PCI15A", "JHU019", "PCI15B", "UMSCC14C"]}
+{"pmid": "23351302", "cells": []}
+{"pmid": "24970177", "cells": ["OE33", "ML1"]}
+{"pmid": "22968475", "cells": ["CA922"]}
+{"pmid": "23007964", "cells": []}
+{"pmid": "23021083", "cells": ["DETROIT562", "PLV101"]}
+{"pmid": "23028842", "cells": ["OSCC3"]}
+{"pmid": "23029062", "cells": ["HO1U1", "SA3"]}
+{"pmid": "23043547", "cells": []}
+{"pmid": "23050025", "cells": []}
+{"pmid": "23118946", "cells": ["FADU", "DKO"]}
+{"pmid": "23138939", "cells": []}
+{"pmid": "23144906", "cells": ["SACC83"]}
+{"pmid": "23152886", "cells": []}
+{"pmid": "23159910", "cells": ["SAS", "FADU"]}
+{"pmid": "22828609", "cells": []}
+{"pmid": "22836510", "cells": []}
+{"pmid": "22839099", "cells": ["SA3", "H1"]}
+{"pmid": "22873792", "cells": ["AW13516", "AW8507"]}
+{"pmid": "22912841", "cells": ["BHY", "CAL33"]}
+{"pmid": "22920673", "cells": ["HN5", "HN3", "CAL27", "SIHN5B"]}
+{"pmid": "22922995", "cells": ["MISK815", "MISK"]}
+{"pmid": "22927951", "cells": []}
+{"pmid": "22498108", "cells": ["SCC9", "HACAT"]}
+{"pmid": "22523597", "cells": ["HELA", "HCT116", "HN3"]}
+{"pmid": "22536345", "cells": ["KB"]}
+{"pmid": "22545054", "cells": []}
+{"pmid": "22580838", "cells": ["OSC4", "CAL27"]}
+{"pmid": "22629428", "cells": ["UMSCC74B", "UMSCC74A"]}
+{"pmid": "22641218", "cells": ["UMSCC46", "UMSCC6", "22B"]}
+{"pmid": "22719913", "cells": ["CAL27", "LEUK1", "HIOEC"]}
+{"pmid": "22158047", "cells": ["SCC25", "CAL27", "SCC15"]}
+{"pmid": "22209887", "cells": ["HSC3"]}
+{"pmid": "22289787", "cells": ["FADU", "SFFV"]}
+{"pmid": "22339894", "cells": ["SCC7", "CAL27"]}
+{"pmid": "22374749", "cells": ["SIHN011A", "SIHN011B", "SIHN011ASCB"]}
+{"pmid": "22403616", "cells": ["WSUHN13", "CAL27"]}
+{"pmid": "22453101", "cells": []}
+{"pmid": "22489152", "cells": []}
+{"pmid": "21986939", "cells": ["UMSCC74A", "UMSCC74B"]}
+{"pmid": "21989183", "cells": []}
+{"pmid": "22016766", "cells": ["UMSCC22B", "SCC22B", "HELA", "22BSCC"]}
+{"pmid": "22075705", "cells": ["KYSE70"]}
+{"pmid": "22086183", "cells": []}
+{"pmid": "22087251", "cells": ["SCC2", "HELA"]}
+{"pmid": "22114688", "cells": ["AW13516", "HEK293", "SHRNAK82", "PEGFP1"]}
+{"pmid": "22140506", "cells": []}
+{"pmid": "21801448", "cells": ["HOC313", "CA922", "SAOS2", "HOC313C83"]}
+{"pmid": "21808135", "cells": []}
+{"pmid": "21826155", "cells": []}
+{"pmid": "21896192", "cells": []}
+{"pmid": "21927027", "cells": ["SCC9", "DETROIT562", "FADU"]}
+{"pmid": "21939503", "cells": ["686LN", "PCI37A"]}
+{"pmid": "21952624", "cells": ["SAS", "FR2"]}
+{"pmid": "21472714", "cells": ["UMSCC17B", "UMSCC1"]}
+{"pmid": "21479526", "cells": []}
+{"pmid": "21488189", "cells": ["SNU1041"]}
+{"pmid": "21685938", "cells": ["HSC3"]}
+{"pmid": "21720550", "cells": ["JHU012", "HN12"]}
+{"pmid": "21726465", "cells": []}
+{"pmid": "21092172", "cells": ["TCA"]}
+{"pmid": "21103065", "cells": ["OSC2", "L2"]}
+{"pmid": "21124766", "cells": ["SA3", "H1"]}
+{"pmid": "21172010", "cells": []}
+{"pmid": "21209716", "cells": []}
+{"pmid": "21283629", "cells": ["U2OS", "MCF7", "UMSCC47", "FADU"]}
+{"pmid": "21283807", "cells": ["SQ20B"]}
+{"pmid": "21285980", "cells": ["TEC"]}
+{"pmid": "21368886", "cells": ["NIH3T3", "HELA", "U2OS", "MCF10A", "HCT116"]}
+{"pmid": "21378409", "cells": ["FADU", "HSC3"]}
+{"pmid": "20729916", "cells": ["UMSCC11A", "UMSCC", "22B", "UMSCC11A6"]}
+{"pmid": "20840769", "cells": []}
+{"pmid": "20849637", "cells": ["MDAMB231", "MDAMB321"]}
+{"pmid": "20856931", "cells": ["1CC8"]}
+{"pmid": "20947470", "cells": []}
+{"pmid": "20979610", "cells": ["OECM1", "293T"]}
+{"pmid": "21052543", "cells": []}
+{"pmid": "20635445", "cells": []}
+{"pmid": "20682068", "cells": []}
+{"pmid": "20700123", "cells": ["FADU"]}
+{"pmid": "19649326", "cells": ["UTSCC45", "FADU"]}
+{"pmid": "19742317", "cells": ["SCC22B"]}
+{"pmid": "19746172", "cells": ["SCC25", "CAL27"]}
+{"pmid": "19753298", "cells": []}
+{"pmid": "19891769", "cells": ["TCA8113"]}
+{"pmid": "20105337", "cells": ["HELA"]}
+{"pmid": "19325845", "cells": []}
+{"pmid": "19500341", "cells": ["TCA8113"]}
+{"pmid": "19521519", "cells": ["HSC3", "CA922"]}
+{"pmid": "19036131", "cells": ["ACC3"]}
+{"pmid": "19091137", "cells": ["HSG"]}
+{"pmid": "19287496", "cells": []}
+{"pmid": "18542064", "cells": ["TR138", "SCC25"]}
+{"pmid": "18657901", "cells": []}
+{"pmid": "18931703", "cells": ["FADU", "SCC61"]}
+{"pmid": "18950535", "cells": ["SCCVII"]}
+{"pmid": "18955325", "cells": []}
+{"pmid": "19002186", "cells": []}
+{"pmid": "19015635", "cells": ["SCC15", "SCC4", "PGL3B", "PGL3BTRTP"]}
+{"pmid": "17592499", "cells": []}
+{"pmid": "17895985", "cells": ["HELA", "293T"]}
+{"pmid": "18253113", "cells": ["C57BL6"]}
+{"pmid": "18347929", "cells": []}
+{"pmid": "18349846", "cells": ["SCC38", "SCC40", "FRNKSCC40", "PWZL", "FRNK"]}
+{"pmid": "18412945", "cells": []}
+{"pmid": "18473010", "cells": []}
+{"pmid": "18522733", "cells": []}
+{"pmid": "15292943", "cells": []}
+{"pmid": "15316561", "cells": []}
+{"pmid": "15714205", "cells": []}
+{"pmid": "16479256", "cells": []}
+{"pmid": "17179983", "cells": ["NHOK", "SCC4", "PLL37"]}
+{"pmid": "8641965", "cells": []}
+{"pmid": "9119738", "cells": []}
+{"pmid": "10595745", "cells": []}
+{"pmid": "11953864", "cells": []}
+{"pmid": "12454768", "cells": []}
